@@ -2,4 +2,4 @@
 * [Basic Shapes (red) rmn file](https://github.com/knox-dawson/rm-shapes/blob/eb9d526bd1c75de1d4fa07115abfc793d6de4c1c/rmn/shapes-red.rmn)
 * [Basic Shapes (red) hcl file](https://github.com/knox-dawson/rm-shapes/blob/eb9d526bd1c75de1d4fa07115abfc793d6de4c1c/hcl/shapes-red.hcl)
 
-![shapes-red-border](https://github.com/user-attachments/assets/0510cf34-b4a3-4498-a347-7c28037e07b2)
+![Basic Shapes (red)](https://github.com/user-attachments/assets/0510cf34-b4a3-4498-a347-7c28037e07b2)
