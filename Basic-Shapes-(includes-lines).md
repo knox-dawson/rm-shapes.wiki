@@ -1,1 +1,1 @@
-[Basic Shapes hcl file](hcl/shapes.hcl)
+[Basic Shapes hcl file](https://github.com/knox-dawson/rm-shapes/blob/5985125c24ab613904edd24b4612628aa8238de0/hcl/shapes.hcl)
