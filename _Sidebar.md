@@ -1,4 +1,4 @@
 - [Home](Home)
 - [Basic Shapes](Basic-Shapes-(includes-lines))
   - [Basic Shapes (red)](Basic-Shapes-(red))
-  - [Basic Shapes (red)](Basic-Shapes-(blue))
+  - [Basic Shapes (blue)](Basic-Shapes-(blue))
