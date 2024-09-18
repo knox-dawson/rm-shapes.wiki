@@ -3,7 +3,7 @@
   - [Basic Shapes (red)](Basic-Shapes-(red))
   - [Basic Shapes (blue)](Basic-Shapes-(blue))
   - [Basic Shapes (gray)](Basic-Shapes-(gray))
-- [Circles][Circles]  
-  - [Circles (red)][Circles-(red)]
-  - [Circles (blue)][Circles-(blue)]
-  - [Circles (gray)][Circles-(gray)]
+- [Circles](Circles)
+  - [Circles (red)](Circles-(red))
+  - [Circles (blue)](Circles-(blue))
+  - [Circles (gray)](Circles-(gray))
