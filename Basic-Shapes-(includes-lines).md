@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Basic Shapes](Basic-Shapes-%28includes-lines%29)
+[Home](home) &#x21D2; [Basic Shapes](Basic-Shapes-(includes-lines))
 
 * [Basic Shapes (black) rmdoc file](https://github.com/knox-dawson/rm-shapes/blob/fc62e00d51f3c02343ef767d164ae4a15bbf2761/rmdoc/shapes.rmdoc)
 * [Basic Shapes (black) rmn file](https://github.com/knox-dawson/rm-shapes/blob/fc62e00d51f3c02343ef767d164ae4a15bbf2761/rmn/shapes.rmn)
