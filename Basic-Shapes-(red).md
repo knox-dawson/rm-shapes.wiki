@@ -4,4 +4,5 @@
 * [Basic Shapes (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/shapes-red.rmn)
 * [Basic Shapes hcl file](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/shapes.hcl)
 
-![Basic Shapes (red)](https://github.com/user-attachments/assets/0510cf34-b4a3-4498-a347-7c28037e07b2)
+![Basic Shapes (red)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/shapes-red.png)
+
