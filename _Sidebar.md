@@ -15,3 +15,7 @@
   - [Diamonds (red)](Diamonds-(red))
   - [Diamonds (blue)](Diamonds-(blue))
   - [Diamonds (gray)](Diamonds-(gray))
+- [Pentagons](Pentagons)
+  - [Pentagons (red)](Pentagons-(red))
+  - [Pentagons (blue)](Pentagons-(blue))
+  - [Pentagons (gray)](Pentagons-(gray))

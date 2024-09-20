@@ -4,3 +4,4 @@ Welcome to the rm-shapes wiki!
 - [Circles](Circles)
 - [Squares](Squares)
 - [Diamonds](Diamonds)
+- [Pentagons](Pentagons)
