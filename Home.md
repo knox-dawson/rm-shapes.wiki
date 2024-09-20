@@ -8,3 +8,4 @@ Welcome to the rm-shapes wiki!
 - [Hexagons Horizontal](Hexagons-Horizontal)
 - [Hexagons Vertical](Hexagons-Vertical)
 - [Octagons Horizontal](Octagons-Horizontal)
+- [Octagons Vertical](Octagons-Vertical)

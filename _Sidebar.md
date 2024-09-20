@@ -31,3 +31,7 @@
   - [Octagons Horizontal (red)](Octagons-Horizontal-(red))
   - [Octagons Horizontal (blue)](Octagons-Horizontal-(blue))
   - [Octagons Horizontal (gray)](Octagons-Horizontal-(gray))
+- [Octagons Vertical](Octagons-Vertical)
+  - [Octagons Vertical (red)](Octagons-Vertical-(red))
+  - [Octagons Vertical (blue)](Octagons-Vertical-(blue))
+  - [Octagons Vertical (gray)](Octagons-Vertical-(gray))
