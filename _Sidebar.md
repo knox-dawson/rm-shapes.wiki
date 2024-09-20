@@ -7,3 +7,7 @@
   - [Circles (red)](Circles-(red))
   - [Circles (blue)](Circles-(blue))
   - [Circles (gray)](Circles-(gray))
+- [Squares](Squares)
+  - [Squares (red)](Squares-(red))
+  - [Squares (blue)](Squares-(blue))
+  - [Squares (gray)](Squares-(gray))
