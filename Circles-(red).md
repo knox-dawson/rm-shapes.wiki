@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Circles](Circles) &#x21D2; [Circles](Circles-(red))
+[Home](home) &#x21D2; [Circles](Circles) &#x21D2; [Circles (red)](Circles-(red))
 
 * [Circles Thickest (red) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/circles-thickest-red.rmdoc)
 * [Circles Thickest (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/circles-thickest-red.rmn)

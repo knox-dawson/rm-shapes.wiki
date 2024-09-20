@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Circles](Circles) &#x21D2; [Circles](Circles-(gray))
+[Home](home) &#x21D2; [Circles](Circles) &#x21D2; [Circles (gray)](Circles-(gray))
 
 * [Circles Thickest (gray) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/circles-thickest-gray.rmdoc)
 * [Circles Thickest (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/circles-thickest-gray.rmn)
