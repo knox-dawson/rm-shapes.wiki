@@ -2,3 +2,5 @@ Welcome to the rm-shapes wiki!
 
 - [Basic Shapes](Basic-Shapes-(includes-lines))
 - [Circles](Circles)
+- [Squares](Squares)
+- [Diamonds](Diamonds)

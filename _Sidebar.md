@@ -11,3 +11,7 @@
   - [Squares (red)](Squares-(red))
   - [Squares (blue)](Squares-(blue))
   - [Squares (gray)](Squares-(gray))
+- [Diamonds](Diamonds)
+  - [Diamonds (red)](Diamonds-(red))
+  - [Diamonds (blue)](Diamonds-(blue))
+  - [Diamonds (gray)](Diamonds-(gray))
