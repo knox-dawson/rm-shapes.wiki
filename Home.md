@@ -7,3 +7,4 @@ Welcome to the rm-shapes wiki!
 - [Pentagons](Pentagons)
 - [Hexagons Horizontal](Hexagons-Horizontal)
 - [Hexagons Vertical](Hexagons-Vertical)
+- [Octagons Horizontal](Octagons-Horizontal)
