@@ -19,3 +19,7 @@
   - [Pentagons (red)](Pentagons-(red))
   - [Pentagons (blue)](Pentagons-(blue))
   - [Pentagons (gray)](Pentagons-(gray))
+- [Hexagons Horizontal](Hexagons-Horizontal)
+  - [Hexagons Horizontal (red)](Hexagons-Horizontal-(red))
+  - [Hexagons Horizontal (blue)](Hexagons-Horizontal-(blue))
+  - [Hexagons Horizontal (gray)](Hexagons-Horizontal-(gray))

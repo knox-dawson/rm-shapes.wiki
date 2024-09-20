@@ -5,3 +5,4 @@ Welcome to the rm-shapes wiki!
 - [Squares](Squares)
 - [Diamonds](Diamonds)
 - [Pentagons](Pentagons)
+- [Hexagons Horizontal](Hexagons-Horizontal)
