@@ -1,5 +1,6 @@
 Welcome to the rm-shapes wiki!
 
+- [Arrows](Arrows)
 - [Basic Shapes](Basic-Shapes-(includes-lines))
 - [Circles](Circles)
 - [Squares](Squares)
