@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Triangles Equilateral](Triangles Equilateral) &#x21D2; [Triangles Equilateral (gray)](Triangles-Equilateral-(gray))
+[Home](home) &#x21D2; [Triangles Equilateral](Triangles-Equilateral) &#x21D2; [Triangles Equilateral (gray)](Triangles-Equilateral-(gray))
 
 * [Triangles Equilateral Thickest (gray) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thickest-gray.rmdoc)
 * [Triangles Equilateral Thickest (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/triangles-equilateral-thickest-gray.rmn)
