@@ -3,6 +3,7 @@ Welcome to the rm-shapes wiki!
 - [Arrows](Arrows)
 - [Basic Shapes](Basic-Shapes-(includes-lines))
 - [Circles](Circles)
+- [Triangles Equilateral](Triangles-Equilateral)
 - [Squares](Squares)
 - [Diamonds](Diamonds)
 - [Pentagons](Pentagons)
