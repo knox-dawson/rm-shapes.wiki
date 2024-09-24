@@ -3,7 +3,7 @@
 * [Unicode Arrows (black) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows.rmdoc)
 * [Unicode Arrows (black) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-arrows.rmn)
 
-[[![Unicode Arrows (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-arrows.png)
+[![Unicode Arrows (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-arrows.png)
 
 * [Unicode Arrows (red) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red.rmdoc)
 * [Unicode Arrows (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-arrows-red.rmn)
