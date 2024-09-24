@@ -3,20 +3,20 @@
 * [Unicode Geometric (black) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-geometric.rmdoc)
 * [Unicode Geometric (black) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-geometric.rmn)
 
-![Unicode Geometric (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-geometric.png)
+[![Unicode Geometric (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-geometric.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-geometric.png)
 
 * [Unicode Geometric (red) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-geometric-red.rmdoc)
 * [Unicode Geometric (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-geometric-red.rmn)
 
-![Unicode Geometric (red)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-geometric-red.png)
+[![Unicode Geometric (red)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-geometric-red.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-geometric-red.png)
 
 * [Unicode Geometric (blue) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-geometric-blue.rmdoc)
 * [Unicode Geometric (blue) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-geometric-blue.rmn)
 
-![Unicode Geometric (blue)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-geometric-blue.png)
+[![Unicode Geometric (blue)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-geometric-blue.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-geometric-blue.png)
 
 * [Unicode Geometric (gray) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-geometric-gray.rmdoc)
 * [Unicode Geometric (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-geometric-gray.rmn)
 
-![Unicode Geometric (gray)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-geometric-gray.png)
+[![Unicode Geometric (gray)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-geometric-gray.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-geometric-gray.png)
 
