@@ -1,5 +1,12 @@
 [Home](home) &#x21D2; [Arrows](Arrows)
 
+> [!NOTE]
+>
+> See also
+>
+> * [Unicode Arrows](Unicode-Arrows)
+> * [Unicode Dingbats](Unicode-Dingbats)
+
 * [Arrows (black) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/arrows.rmdoc)
 * [Arrows (black) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/arrows.rmn)
 
