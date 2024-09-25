@@ -10,6 +10,11 @@
 
 [![Unicode Dingbats2 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-dingbats2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-dingbats2.png)
 
+* [Unicode Dingbats6 (black) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats6.rmdoc)
+* [Unicode Dingbats6 (black) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats6.rmn)
+
+[![Unicode Dingbats6 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-dingbats6.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-dingbats6.png)
+
 * [Unicode Dingbats1 (red) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats1-red.rmdoc)
 * [Unicode Dingbats1 (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats1-red.rmn)
 
@@ -19,6 +24,11 @@
 * [Unicode Dingbats2 (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats2-red.rmn)
 
 [![Unicode Dingbats2 (red)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-dingbats2-red.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-dingbats2-red.png)
+
+* [Unicode Dingbats6 (red) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats6-red.rmdoc)
+* [Unicode Dingbats6 (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats6-red.rmn)
+
+[![Unicode Dingbats6 (red)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-dingbats6-red.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-dingbats6-red.png)
 
 * [Unicode Dingbats1 (blue) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats1-blue.rmdoc)
 * [Unicode Dingbats1 (blue) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats1-blue.rmn)
@@ -30,6 +40,11 @@
 
 [![Unicode Dingbats2 (blue)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-dingbats2-blue.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-dingbats2-blue.png)
 
+* [Unicode Dingbats6 (blue) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats6-blue.rmdoc)
+* [Unicode Dingbats6 (blue) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats6-blue.rmn)
+
+[![Unicode Dingbats6 (blue)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-dingbats6-blue.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-dingbats6-blue.png)
+
 * [Unicode Dingbats1 (gray) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats1-gray.rmdoc)
 * [Unicode Dingbats1 (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats1-gray.rmn)
 
@@ -39,4 +54,9 @@
 * [Unicode Dingbats2 (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats2-gray.rmn)
 
 [![Unicode Dingbats2 (gray)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-dingbats2-gray.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-dingbats2-gray.png)
+
+* [Unicode Dingbats6 (gray) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats6-gray.rmdoc)
+* [Unicode Dingbats6 (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats6-gray.rmn)
+
+[![Unicode Dingbats6 (gray)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-dingbats6-gray.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-dingbats6-gray.png)
 

@@ -20,6 +20,11 @@
 
 [![Unicode Math4 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math4.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math4.png)
 
+* [Unicode Math6 (black) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-math6.rmdoc)
+* [Unicode Math6 (black) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-math6.rmn)
+
+[![Unicode Math6 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math6.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math6.png)
+
 * [Unicode Math1 (red) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-math1-red.rmdoc)
 * [Unicode Math1 (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-math1-red.rmn)
 
@@ -39,6 +44,11 @@
 * [Unicode Math4 (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-math4-red.rmn)
 
 [![Unicode Math4 (red)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math4-red.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math4-red.png)
+
+* [Unicode Math6 (red) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-math6-red.rmdoc)
+* [Unicode Math6 (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-math6-red.rmn)
+
+[![Unicode Math6 (red)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math6-red.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math6-red.png)
 
 * [Unicode Math1 (blue) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-math1-blue.rmdoc)
 * [Unicode Math1 (blue) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-math1-blue.rmn)
@@ -60,6 +70,11 @@
 
 [![Unicode Math4 (blue)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math4-blue.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math4-blue.png)
 
+* [Unicode Math6 (blue) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-math6-blue.rmdoc)
+* [Unicode Math6 (blue) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-math6-blue.rmn)
+
+[![Unicode Math6 (blue)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math6-blue.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math6-blue.png)
+
 * [Unicode Math1 (gray) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-math1-gray.rmdoc)
 * [Unicode Math1 (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-math1-gray.rmn)
 
@@ -79,4 +94,9 @@
 * [Unicode Math4 (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-math4-gray.rmn)
 
 [![Unicode Math4 (gray)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math4-gray.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math4-gray.png)
+
+* [Unicode Math6 (gray) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-math6-gray.rmdoc)
+* [Unicode Math6 (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-math6-gray.rmn)
+
+[![Unicode Math6 (gray)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math6-gray.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math6-gray.png)
 
