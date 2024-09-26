@@ -1,5 +1,12 @@
 [Home](home) &#x21D2; [Triangles Equilateral](Triangles-Equilateral) &#x21D2; [Triangles Equilateral (red)](Triangles-Equilateral-(red))
 
+> [!TIP]
+>
+> * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
+> * Click the links to download the files.
+> * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
+> * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
+
 * [Triangles Equilateral Thickest (red) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thickest-red.rmdoc)
 * [Triangles Equilateral Thickest (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/triangles-equilateral-thickest-red.rmn)
 * [Triangles Equilateral hcl file](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/triangles-equilateral.hcl)

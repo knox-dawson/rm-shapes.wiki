@@ -1,5 +1,12 @@
 [Home](home) &#x21D2; [Octagons Horizontal](Octagons-Horizontal) &#x21D2; [Octagons Horizontal (red)](Octagons-Horizontal-(red))
 
+> [!TIP]
+>
+> * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
+> * Click the links to download the files.
+> * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
+> * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
+
 * [Octagons Horizontal Thickest (red) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thickest-red.rmdoc)
 * [Octagons Horizontal Thickest (red) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thickest-red.rmn)
 * [Octagons Horizontal hcl file](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/octagons-horizontal.hcl)

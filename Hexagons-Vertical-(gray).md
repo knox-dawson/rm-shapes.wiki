@@ -1,5 +1,12 @@
 [Home](home) &#x21D2; [Hexagons Vertical](Hexagons-Vertical) &#x21D2; [Hexagons Vertical (gray)](Hexagons-Vertical-(gray))
 
+> [!TIP]
+>
+> * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
+> * Click the links to download the files.
+> * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
+> * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
+
 * [Hexagons Vertical Thickest (gray) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-gray.rmdoc)
 * [Hexagons Vertical Thickest (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thickest-gray.rmn)
 * [Hexagons Vertical hcl file](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/hexagons-vertical.hcl)

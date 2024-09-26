@@ -1,5 +1,12 @@
 [Home](home) &#x21D2; [Pentagons](Pentagons) &#x21D2; [Pentagons (gray)](Pentagons-(gray))
 
+> [!TIP]
+>
+> * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
+> * Click the links to download the files.
+> * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
+> * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
+
 * [Pentagons Thickest (gray) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/pentagons-thickest-gray.rmdoc)
 * [Pentagons Thickest (gray) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/pentagons-thickest-gray.rmn)
 * [Pentagons hcl file](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/pentagons.hcl)
