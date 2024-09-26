@@ -1,6 +1,6 @@
 Welcome to the rm-shapes wiki!
 
-All shapes provided were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
+All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 
 - [Arrows](Arrows)
 - [Unicode](Unicode)
