@@ -3,6 +3,7 @@ Welcome to the rm-shapes wiki!
 All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 
 - [Arrows](Arrows)
+- [Font Awesome](Font-Awesome)
 - [Unicode](Unicode)
 - [Basic Shapes](Basic-Shapes-(includes-lines))
 - [Circles](Circles)
