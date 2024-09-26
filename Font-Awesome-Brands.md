@@ -1,6 +1,6 @@
 [Home](home) &#x21D2; [Font Awesome](Font-Awesome) &#x21D2; [Font Awesome Brands](Font-Awesome-Brands)
 
-[A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z)
+[0-9](#0-9) | [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z)
 
 > [!TIP]
 >
@@ -8,6 +8,17 @@
 > * Click the links to download the files.
 > * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
+
+## 0-9
+
+* [Font Awesome Brands (svg) 0-9 rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/brands-0-9-1.rmdoc)
+* [Font Awesome Brands (svg) 0-9 rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/brands-0-9-1.rmn)
+* [Font Awesome Brands (png) 0-9 rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/brands_png-0-9.rmdoc)
+* [Font Awesome Brands (png) 0-9 rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/brands_png-0-9.rmn)
+
+[![Font Awesome Brands (svg) 0-9](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/brands-0-9-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/brands-0-9-1.png) [![Font Awesome Brands (png) 0-9](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/brands_png-0-9.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/brands_png-0-9.png)
+
+
 ## A
 
 * [Font Awesome Brands (svg) A-1 rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/brands-a-1.rmdoc)

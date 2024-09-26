@@ -1,6 +1,6 @@
 [Home](home) &#x21D2; [Font Awesome](Font-Awesome) &#x21D2; [Font Awesome Solid](Font-Awesome-Solid)
 
-[A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z)
+[0-9](#0-9) | [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z)
 
 > [!TIP]
 >
@@ -8,6 +8,16 @@
 > * Click the links to download the files.
 > * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
+
+## 0-9
+
+* [Font Awesome Solid (svg) 0-9 rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/solid-0-9-1.rmdoc)
+* [Font Awesome Solid (svg) 0-9 rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/solid-0-9-1.rmn)
+* [Font Awesome Solid (png) 0-9 rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/solid_png-0-9.rmdoc)
+* [Font Awesome Solid (png) 0-9 rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/solid_png-0-9.rmn)
+
+[![Font Awesome Solid (svg) 0-9](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/solid-0-9-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/solid-0-9-1.png) [![Font Awesome Solid (png) 0-9](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/solid_png-0-9.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/solid_png-0-9.png)
+
 ## A
 
 * [Font Awesome Solid (svg) A-1 rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/solid-a-1.rmdoc)
