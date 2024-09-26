@@ -7,11 +7,12 @@
 > * [Unicode Arrows](Unicode-Arrows)
 > * [Unicode Dingbats](Unicode-Dingbats)
 
-* To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
-* Click the links to download the files.
-* Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files).
-* Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
-
+> [!TIP]
+>
+> * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
+> * Click the links to download the files.
+> * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files).
+> * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 
 * [Arrows (black) rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/arrows.rmdoc)
 * [Arrows (black) rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/arrows.rmn)
