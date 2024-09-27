@@ -1,6 +1,6 @@
 [Home](home) &#x21D2; [Font Awesome](Font-Awesome) &#x21D2; [Font Awesome Regular](Font-Awesome-Regular)
 
-[A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z)
+[A](#A) | [B](#B) | [C](#C) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [W](#W)
 
 > [!TIP]
 >
@@ -56,8 +56,6 @@
 * [Font Awesome Regular (png) C-4 rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/regular_png-c-4.rmn)
 
 [![Font Awesome Regular (svg) C-4](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/regular-c-4.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/regular-c-4.png) [![Font Awesome Regular (png) C-4](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/regular_png-c-4.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/regular_png-c-4.png)
-
-## D
 
 ## E
 
@@ -146,8 +144,6 @@
 
 [![Font Awesome Regular (svg) I-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/regular-i-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/regular-i-1.png) [![Font Awesome Regular (png) I-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/regular_png-i-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/regular_png-i-1.png)
 
-## J
-
 ## K
 
 * [Font Awesome Regular (svg) K-1 rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/regular-k-1.rmdoc)
@@ -202,8 +198,6 @@
 
 [![Font Awesome Regular (svg) P-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/regular-p-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/regular-p-1.png) [![Font Awesome Regular (png) P-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/regular_png-p-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/regular_png-p-1.png)
 
-## Q
-
 ## R
 
 * [Font Awesome Regular (svg) R-1 rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/regular-r-1.rmdoc)
@@ -247,8 +241,6 @@
 
 [![Font Awesome Regular (svg) U-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/regular-u-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/regular-u-1.png) [![Font Awesome Regular (png) U-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/regular_png-u-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/regular_png-u-1.png)
 
-## V
-
 ## W
 
 * [Font Awesome Regular (svg) W-1 rmdoc file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/regular-w-1.rmdoc)
@@ -257,10 +249,4 @@
 * [Font Awesome Regular (png) W-1 rmn file](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/regular_png-w-1.rmn)
 
 [![Font Awesome Regular (svg) W-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/regular-w-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/regular-w-1.png) [![Font Awesome Regular (png) W-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/regular_png-w-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/regular_png-w-1.png)
-
-## X
-
-## Y
-
-## Z
 
