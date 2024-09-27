@@ -4,6 +4,7 @@
 >
 > See also
 >
+> * [Font Awesome Solid](Font-Awesome-Solid)
 > * [Unicode Arrows](Unicode-Arrows)
 > * [Unicode Dingbats](Unicode-Dingbats)
 
