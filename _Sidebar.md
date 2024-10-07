@@ -14,7 +14,7 @@
   - [Unicode Geometric](Unicode-Geometric)
   - [Unicode Miscellaneous Symbols](Unicode-Miscellaneous-Symbols)
   - [Unicode Dingbats](Unicode-Dingbats)
-- [Post-it Notes](Post-it Notes)
+- [Post-it Notes](Post-it-Notes)
 - [Basic Shapes](Basic-Shapes-(includes-lines))
   - [Basic Shapes (red)](Basic-Shapes-(red))
   - [Basic Shapes (blue)](Basic-Shapes-(blue))
