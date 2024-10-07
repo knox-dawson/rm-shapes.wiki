@@ -5,6 +5,7 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 - [Arrows](Arrows)
 - [Font Awesome](Font-Awesome)
 - [Unicode](Unicode)
+- [Post-it Notes](Post-it Notes)
 - [Basic Shapes](Basic-Shapes-(includes-lines))
 - [Circles](Circles)
 - [Triangles Equilateral](Triangles-Equilateral)
