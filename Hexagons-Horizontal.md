@@ -8,7 +8,7 @@
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 > ---
 
-## Hexagons-Horizontal Thickest
+## Hexagons Horizontal Thickest
 
 <details>
 <summary>Download</summary>
@@ -34,9 +34,9 @@ $${\color{#000000}&#x2b9a;}$$
 
 </details>
 
-[![Hexagons-Horizontal Thickest (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-thickest.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-thickest.png)
+[![Hexagons Horizontal Thickest (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-thickest.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-thickest.png)
 
-## Hexagons-Horizontal Even Thicker
+## Hexagons Horizontal Even Thicker
 
 <details>
 <summary>Download</summary>
@@ -60,9 +60,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Hexagons-Horizontal Even Thicker (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-ethicker.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-ethicker.png)
+[![Hexagons Horizontal Even Thicker (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-ethicker.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-ethicker.png)
 
-## Hexagons-Horizontal Thicker
+## Hexagons Horizontal Thicker
 
 <details>
 <summary>Download</summary>
@@ -86,9 +86,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Hexagons-Horizontal Thicker (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-thicker.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-thicker.png)
+[![Hexagons Horizontal Thicker (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-thicker.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-thicker.png)
 
-## Hexagons-Horizontal Thick
+## Hexagons Horizontal Thick
 
 <details>
 <summary>Download</summary>
@@ -112,9 +112,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Hexagons-Horizontal Thick (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-thick.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-thick.png)
+[![Hexagons Horizontal Thick (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-thick.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-thick.png)
 
-## Hexagons-Horizontal Medium
+## Hexagons Horizontal Medium
 
 <details>
 <summary>Download</summary>
@@ -138,9 +138,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Hexagons-Horizontal Medium (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-medium.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-medium.png)
+[![Hexagons Horizontal Medium (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-medium.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-medium.png)
 
-## Hexagons-Horizontal Medium Thin
+## Hexagons Horizontal Medium Thin
 
 <details>
 <summary>Download</summary>
@@ -164,9 +164,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Hexagons-Horizontal Medium Thin (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-medthin.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-medthin.png)
+[![Hexagons Horizontal Medium Thin (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-medthin.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-medthin.png)
 
-## Hexagons-Horizontal Thin
+## Hexagons Horizontal Thin
 
 <details>
 <summary>Download</summary>
@@ -190,9 +190,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Hexagons-Horizontal Thin (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-thin.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-thin.png)
+[![Hexagons Horizontal Thin (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-thin.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-thin.png)
 
-## Hexagons-Horizontal Thinner
+## Hexagons Horizontal Thinner
 
 <details>
 <summary>Download</summary>
@@ -216,5 +216,5 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Hexagons-Horizontal Thinner (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-thinner.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-thinner.png)
+[![Hexagons Horizontal Thinner (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/hexagons-horizontal-thinner.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/hexagons-horizontal-thinner.png)
 

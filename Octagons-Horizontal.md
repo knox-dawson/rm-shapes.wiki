@@ -8,7 +8,7 @@
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 > ---
 
-## Octagons-Horizontal Thickest
+## Octagons Horizontal Thickest
 
 <details>
 <summary>Download</summary>
@@ -34,9 +34,9 @@ $${\color{#000000}&#x2b9a;}$$
 
 </details>
 
-[![Octagons-Horizontal Thickest (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-thickest.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-thickest.png)
+[![Octagons Horizontal Thickest (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-thickest.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-thickest.png)
 
-## Octagons-Horizontal Even Thicker
+## Octagons Horizontal Even Thicker
 
 <details>
 <summary>Download</summary>
@@ -60,9 +60,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Octagons-Horizontal Even Thicker (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-ethicker.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-ethicker.png)
+[![Octagons Horizontal Even Thicker (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-ethicker.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-ethicker.png)
 
-## Octagons-Horizontal Thicker
+## Octagons Horizontal Thicker
 
 <details>
 <summary>Download</summary>
@@ -86,9 +86,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Octagons-Horizontal Thicker (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-thicker.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-thicker.png)
+[![Octagons Horizontal Thicker (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-thicker.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-thicker.png)
 
-## Octagons-Horizontal Thick
+## Octagons Horizontal Thick
 
 <details>
 <summary>Download</summary>
@@ -112,9 +112,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Octagons-Horizontal Thick (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-thick.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-thick.png)
+[![Octagons Horizontal Thick (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-thick.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-thick.png)
 
-## Octagons-Horizontal Medium
+## Octagons Horizontal Medium
 
 <details>
 <summary>Download</summary>
@@ -138,9 +138,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Octagons-Horizontal Medium (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-medium.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-medium.png)
+[![Octagons Horizontal Medium (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-medium.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-medium.png)
 
-## Octagons-Horizontal Medium Thin
+## Octagons Horizontal Medium Thin
 
 <details>
 <summary>Download</summary>
@@ -164,9 +164,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Octagons-Horizontal Medium Thin (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-medthin.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-medthin.png)
+[![Octagons Horizontal Medium Thin (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-medthin.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-medthin.png)
 
-## Octagons-Horizontal Thin
+## Octagons Horizontal Thin
 
 <details>
 <summary>Download</summary>
@@ -190,9 +190,9 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Octagons-Horizontal Thin (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-thin.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-thin.png)
+[![Octagons Horizontal Thin (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-thin.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-thin.png)
 
-## Octagons-Horizontal Thinner
+## Octagons Horizontal Thinner
 
 <details>
 <summary>Download</summary>
@@ -216,5 +216,5 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Octagons-Horizontal Thinner (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-thinner.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-thinner.png)
+[![Octagons Horizontal Thinner (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/octagons-horizontal-thinner.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/octagons-horizontal-thinner.png)
 
