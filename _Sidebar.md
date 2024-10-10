@@ -15,7 +15,7 @@
   - [Unicode Miscellaneous Symbols](Unicode-Miscellaneous-Symbols)
   - [Unicode Dingbats](Unicode-Dingbats)
 - [Post-it Notes](Post-it-Notes)
-- [Basic Shapes](Basic-Shapes-(includes-lines))
+- [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
 - [Triangles Equilateral](Triangles-Equilateral)
 - [Squares](Squares)

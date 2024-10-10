@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Basic Shapes](Basic-Shapes-(includes-lines))
+[Home](home) &#x21D2; [Basic Shapes](Basic-Shapes)
 
 > [!TIP]
 >
