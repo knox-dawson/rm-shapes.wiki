@@ -8,48 +8,31 @@
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 > ---
 
-## Basic Shapes (black)
+## Basic Shapes
 
-&#x2b9e;
+<details>
+<summary>Download</summary>
+
+$${\color{#000000}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/shapes.rmn) |
+[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/shapes.rmn)
+(black)<br>
+$${\color{#c23132}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes-red.rmdoc) |
+[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/shapes-red.rmn)
+(red)<br>
+$${\color{#304ae0}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes-blue.rmdoc) |
+[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/shapes-blue.rmn)
+(blue)<br>
+$${\color{#909090}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes-gray.rmdoc) |
+[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/shapes-gray.rmn)
+(gray)<br>
+$${\color{#000000}&#x2b9a;}$$
 [hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/shapes.hcl)
+
+</details>
 
 [![Basic Shapes (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/shapes.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/shapes.png)
 
-<details>
-<summary>
-<u><b>Colors</b></u>
-$${\color{#c23132}&#x2baf;}$$
-$${\color{#304ae0}&#x2baf;}$$
-$${\color{#909090}&#x2baf;}$$
-</summary>
-
-## Basic Shapes (red)
-
-$${\color{#c23132}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/shapes-red.rmn) |
-[hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/shapes.hcl)
-
-[![Basic Shapes (red)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/shapes-red.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/shapes-red-3.14.png)
-
-## Basic Shapes (blue)
-
-$${\color{#304ae0}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes-blue.rmdoc) |
-[hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/shapes.hcl)
-
-[![Basic Shapes (blue)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/shapes-blue.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/shapes-blue-3.14.png)
-
-## Basic Shapes (gray)
-
-$${\color{#909090}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/shapes-gray.rmn) |
-[hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/shapes.hcl)
-
-[![Basic Shapes (gray)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/shapes-gray.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/shapes-gray-3.14.png)
-
-</details>
