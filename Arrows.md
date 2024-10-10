@@ -26,7 +26,7 @@
 
 <details>
 <summary>
-Colors
+<u><b>Colors</b></u>
 $${\color{#c23132}&#x2baf;}$$
 $${\color{#304ae0}&#x2baf;}$$
 $${\color{#909090}&#x2baf;}$$
