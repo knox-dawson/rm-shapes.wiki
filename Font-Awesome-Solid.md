@@ -408,6 +408,9 @@ $${\color{#000000}&#x2b9e;}$$
 [![Font Awesome Solid (svg) C-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/solid-c-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/solid-c-1.png)
 [![Font Awesome Solid (png) C-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/solid_png-c-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/solid_png-c-1.png)
 
+<details>
+<summary>Download</summary>
+
 $${\color{#000000}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/solid-c-2.rmdoc) |
 [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/solid-c-2.rmn)
@@ -693,9 +696,6 @@ $${\color{#000000}&#x2b9e;}$$
 
 [![Font Awesome Solid (svg) C-18](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/solid-c-18.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/solid-c-18.png)
 [![Font Awesome Solid (png) C-18](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/solid_png-c-18.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/solid_png-c-18.png)
-
-<details>
-<summary>Download</summary>
 
 ## D
 
