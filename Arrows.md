@@ -17,43 +17,29 @@
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 > ---
 
-## Arrows (black)
-
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/arrows.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/arrows.rmn)
-
-[![Arrows (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/arrows.png)
+## Arrows
 
 <details>
-<summary>
-<u><b>Colors</b></u>
-$${\color{#c23132}&#x2baf;}$$
-$${\color{#304ae0}&#x2baf;}$$
-$${\color{#909090}&#x2baf;}$$
-</summary>
+<summary>Download</summary>
 
-## Arrows (red)
-
+$${\color{#000000}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/arrows.rmdoc) |
+[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/arrows.rmn)
+(black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/arrows-red.rmdoc) |
 [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/arrows-red.rmn)
-
-[![Arrows (red)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/arrows-red.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/arrows-red.png)
-
-## Arrows (blue)
-
+(red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/arrows-blue.rmdoc) |
 [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/arrows-blue.rmn)
-
-[![Arrows (blue)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/arrows-blue.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/arrows-blue.png)
-
-## Arrows (gray)
-
+(blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/arrows-gray.rmdoc) |
 [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/arrows-gray.rmn)
-
-[![Arrows (gray)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/arrows-gray.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/arrows-gray.png)
+(gray)
 
 </details>
+
+[![Arrows (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/arrows.png)
+
