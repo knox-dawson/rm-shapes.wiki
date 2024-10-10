@@ -113,7 +113,7 @@ $${\color{#909090}&#x2b9e;}$$
 </details>
 
 [![Unicode Math1 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math1.png)
-[![Unicode Math2 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math2.png)
+[![Unicode Math2 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math2.png)<br>
 [![Unicode Math3 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math3.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math3.png)
 [![Unicode Math4 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math4.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math4.png)<br>
 [![Unicode Math6 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-math6.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-math6.png)

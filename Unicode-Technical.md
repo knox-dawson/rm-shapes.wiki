@@ -75,6 +75,6 @@ $${\color{#909090}&#x2b9e;}$$
 </details>
 
 [![Unicode Technical1 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-technical1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-technical1.png)
-[![Unicode Technical2 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-technical2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-technical2.png)
+[![Unicode Technical2 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-technical2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-technical2.png)<br>
 [![Unicode Technical6 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-technical6.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-technical6.png)
 

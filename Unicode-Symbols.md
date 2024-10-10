@@ -53,6 +53,6 @@ $${\color{#909090}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Symbols (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-symbols.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-symbols.png)
+[![Unicode Symbols (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-symbols.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-symbols.png)<br>
 [![Unicode Symbols6 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-symbols6.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-symbols6.png)
 
