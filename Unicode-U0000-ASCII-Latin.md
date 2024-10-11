@@ -8,12 +8,12 @@
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 > ---
 
-## Unicode U0000 - U024F Basic Latin (ASCII), Latin-1, Latin-A, Latin-B
+## Unicode U0000-U024F Basic Latin (ASCII), Latin-1, Latin-A, Latin-B
 
 <details>
 <summary>Reference Charts</summary>
 
-### Basic Latin (ASCII)
+### U0000-U007F Basic Latin (ASCII)
 
 <details>
 <summary>Download</summary>
@@ -26,7 +26,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 [![Unicode ASCII](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U0000-ascii.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U0000-ascii.png)
 
-### Latin 1
+### U0080-U00FF Latin 1
 
 <details>
 <summary>Download</summary>
@@ -39,7 +39,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 [![Unicode Latin-1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U0080-latin-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U0080-latin-1.png)
 
-### Latin A
+### U0100-U017F Latin A
 
 <details>
 <summary>Download</summary>
@@ -52,7 +52,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 [![Unicode Latin-A](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U0100-latin-A.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U0100-latin-A.png)
 
-### Latin B
+### U0180-U024F Latin B
 
 <details>
 <summary>Download</summary>
