@@ -10,7 +10,8 @@
 
 ## Unicode Basic Latin (ASCII), Latin-1, Latin-A, Latin-B
 
-### Reference Charts
+<details>
+<summary>Reference Charts</summary>
 
 ### Basic Latin (ASCII)
 
@@ -64,3 +65,4 @@ $${\color{#000000}&#x2b9e;}$$
 
 [![Unicode Latin-B](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U0180-latin-B.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U0180-latin-B.png)
 
+</details>
