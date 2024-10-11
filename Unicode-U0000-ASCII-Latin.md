@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Unicode](Unicode) &#x21D2; [Unicode ASCII Latin](Unicode-ASCII-Latin)
+[Home](home) &#x21D2; [Unicode](Unicode) &#x21D2; [Unicode U0000 ASCII Latin](Unicode-U0000-ASCII-Latin)
 
 > [!TIP]
 >
@@ -8,7 +8,7 @@
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 > ---
 
-## Unicode Basic Latin (ASCII), Latin-1, Latin-A, Latin-B
+## Unicode U0000 - U024F Basic Latin (ASCII), Latin-1, Latin-A, Latin-B
 
 <details>
 <summary>Reference Charts</summary>
