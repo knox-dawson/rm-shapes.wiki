@@ -25,7 +25,35 @@ $${\color{#304ae0}&#x2b9e;}$$
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thickest-gray.rmdoc) |
-(gray)<br>
+(gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thickest-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thickest-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thickest-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thickest-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thickest-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thickest-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thickest-lightyellow.rmdoc) |
+(lightyellow)<br>
 $${\color{#000000}&#x2b9a;}$$
 [hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/diamonds.hcl)
 
@@ -51,6 +79,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-ethicker-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-ethicker-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-ethicker-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-ethicker-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-ethicker-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-ethicker-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-ethicker-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-ethicker-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -74,6 +130,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thicker-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thicker-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thicker-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thicker-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thicker-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thicker-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thicker-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thicker-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -97,6 +181,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thick-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thick-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thick-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thick-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thick-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thick-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thick-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thick-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -120,6 +232,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medium-gray.rmdoc)
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medium-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medium-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medium-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medium-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medium-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medium-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medium-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -143,6 +283,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medthin-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medthin-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medthin-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medthin-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medthin-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medthin-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medthin-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-medthin-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -166,6 +334,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thin-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thin-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thin-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thin-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thin-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thin-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thin-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thin-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -189,6 +385,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thinner-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thinner-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thinner-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thinner-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thinner-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thinner-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thinner-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/diamonds-thinner-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 

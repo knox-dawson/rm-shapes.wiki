@@ -25,7 +25,35 @@ $${\color{#304ae0}&#x2b9e;}$$
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thickest-gray.rmdoc) |
-(gray)<br>
+(gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thickest-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thickest-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thickest-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thickest-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thickest-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thickest-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thickest-lightyellow.rmdoc) |
+(lightyellow)<br>
 $${\color{#000000}&#x2b9a;}$$
 [hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/triangles-equilateral.hcl)
 
@@ -51,6 +79,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-ethicker-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-ethicker-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-ethicker-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-ethicker-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-ethicker-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-ethicker-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-ethicker-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-ethicker-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -74,6 +130,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thicker-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thicker-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thicker-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thicker-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thicker-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thicker-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thicker-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thicker-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -97,6 +181,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thick-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thick-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thick-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thick-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thick-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thick-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thick-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thick-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -120,6 +232,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medium-gray.rmdoc)
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medium-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medium-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medium-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medium-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medium-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medium-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medium-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -143,6 +283,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medthin-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medthin-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medthin-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medthin-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medthin-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medthin-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medthin-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-medthin-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -166,6 +334,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thin-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thin-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thin-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thin-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thin-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thin-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thin-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thin-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -189,6 +385,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thinner-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thinner-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thinner-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thinner-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thinner-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thinner-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thinner-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-equilateral-thinner-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 

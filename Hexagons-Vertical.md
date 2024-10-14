@@ -25,7 +25,35 @@ $${\color{#304ae0}&#x2b9e;}$$
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-gray.rmdoc) |
-(gray)<br>
+(gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-lightyellow.rmdoc) |
+(lightyellow)<br>
 $${\color{#000000}&#x2b9a;}$$
 [hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/hexagons-vertical.hcl)
 
@@ -51,6 +79,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -74,6 +130,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -97,6 +181,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -120,6 +232,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-gray.rmdoc)
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -143,6 +283,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -166,6 +334,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
@@ -189,6 +385,34 @@ $${\color{#304ae0}&#x2b9e;}$$
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-gray.rmdoc) |
 (gray)
+<br>
+$${\color{#91Da71}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-green.rmdoc) |
+(green)
+<br>
+$${\color{#FAE719}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-yellow.rmdoc) |
+(yellow)
+<br>
+$${\color{#74D2E8}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-cyan.rmdoc) |
+(cyan)
+<br>
+$${\color{#C07FD2}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-magenta.rmdoc) |
+(magenta)
+<br>
+$${\color{#FF55CF}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-pink.rmdoc) |
+(pink)
+<br>
+$${\color{#A9FA5C}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-lightgreen.rmdoc) |
+(lightgreen)
+<br>
+$${\color{#FEFD60}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-lightyellow.rmdoc) |
+(lightyellow)
 
 </details>
 
