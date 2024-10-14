@@ -198,3 +198,41 @@ $${\color{#000000}&#x2b9e;}$$
 [![Unicode Number Forms](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2150-number-forms.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/2150-number-forms.png)
 
 </details>
+
+<details>
+<summary>Prior Art</summary>
+
+## Unicode Number Forms
+
+<details>
+<summary>Download</summary>
+
+### Small font
+
+$${\color{#000000}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-number-forms.rmdoc) |
+[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-number-forms.rmn)
+(black)<br>
+$${\color{#c23132}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-number-forms-red.rmdoc) |
+(red)<br>
+$${\color{#304ae0}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-number-forms-blue.rmdoc) |
+(blue)<br>
+$${\color{#909090}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-number-forms-gray.rmdoc) |
+(gray)
+
+### Medium font
+
+$${\color{#000000}&#x2b9e;}$$
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-number-forms6.rmdoc) |
+[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-number-forms6.rmn)
+(black)<br>
+
+</details>
+
+[![Unicode Number Forms (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-number-forms.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-number-forms.png)
+[![Unicode Number Forms6 (black)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/unicode-number-forms6.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/unicode-number-forms6.png)
+
+</details>

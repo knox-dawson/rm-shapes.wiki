@@ -4,7 +4,6 @@
 - [Unicode U2150 Number Forms](Unicode-U2150-Number-Forms)
 - [Unicode U2190 Arrows](Unicode-U2190-Arrows)
 - [Unicode Symbols](Unicode-Symbols)
-- [Unicode Number Forms](Unicode-Number-Forms)
 - [Unicode Math](Unicode-Math)
 - [Unicode Technical](Unicode-Technical)
 - [Unicode Enclosed Alphanumeric](Unicode-Enclosed-Alphanumeric)
