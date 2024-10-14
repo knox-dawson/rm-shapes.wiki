@@ -8,7 +8,7 @@
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 > ---
 
-## Unicode-U2460-Enclosed-Alphanumerics
+## Unicode U2460-U24FF Enclosed Alphanumerics
 
 ### U2460-U2471
 
