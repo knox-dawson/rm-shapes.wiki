@@ -8,7 +8,7 @@
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 > ---
 
-## Unicode U2300-U22FF Miscellaneous Technical
+## Unicode U2300-U23FF Miscellaneous Technical
 
 ### U2300-U230B
 
@@ -959,7 +959,7 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Reference Charts</summary>
 
-### U2300-U22FF Miscellaneous Technical
+### U2300-U23FF Miscellaneous Technical
 
 <details>
 <summary>Download</summary>
