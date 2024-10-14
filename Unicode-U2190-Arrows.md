@@ -319,12 +319,12 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <summary>Download</summary>
 
 $${\color{#000000}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/U2190-Arrows.rmn)
+[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-arrows.rmdoc) |
+[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/U2190-arrows.rmn)
 
 </details>
 
-[![Unicode Number Forms](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2190-Arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/2190-Arrows.png)
+[![Unicode Number Forms](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2190-arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/2190-arrows.png)
 
 </details>
 
@@ -342,36 +342,6 @@ $${\color{#000000}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows.rmdoc) |
 [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-arrows.rmn)
 (black)<br>
-$${\color{#C23132}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows-red.rmdoc) |
-(red)<br>
-$${\color{#304AE0}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows-blue.rmdoc) |
-(blue)<br>
-$${\color{#909090}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows-gray.rmdoc) |
-(gray)<br>
-$${\color{#91Da71}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows-green.rmdoc) |
-(green)<br>
-$${\color{#FAE719}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows-yellow.rmdoc) |
-(yellow)<br>
-$${\color{#74D2E8}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows-cyan.rmdoc) |
-(cyan)<br>
-$${\color{#C07FD2}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows-magenta.rmdoc) |
-(magenta)<br>
-$${\color{#FF55CF}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows-pink.rmdoc) |
-(pink)<br>
-$${\color{#A9FA5C}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows-lightgreen.rmdoc) |
-(lightgreen)<br>
-$${\color{#FEFD60}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U2190-Arrows-lightyellow.rmdoc) |
-(lightyellow)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red.rmdoc) |
 (red)<br>
@@ -388,36 +358,6 @@ $${\color{#000000}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows6.rmdoc) |
 [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-arrows6.rmn)
 (black)<br>
-$${\color{#C23132}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red-red.rmdoc) |
-(red)<br>
-$${\color{#304AE0}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red-blue.rmdoc) |
-(blue)<br>
-$${\color{#909090}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red-gray.rmdoc) |
-(gray)<br>
-$${\color{#91Da71}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red-green.rmdoc) |
-(green)<br>
-$${\color{#FAE719}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red-yellow.rmdoc) |
-(yellow)<br>
-$${\color{#74D2E8}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red-cyan.rmdoc) |
-(cyan)<br>
-$${\color{#C07FD2}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red-magenta.rmdoc) |
-(magenta)<br>
-$${\color{#FF55CF}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red-pink.rmdoc) |
-(pink)<br>
-$${\color{#A9FA5C}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red-lightgreen.rmdoc) |
-(lightgreen)<br>
-$${\color{#FEFD60}&#x2b9e;}$$
-[rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows-red-lightyellow.rmdoc) |
-(lightyellow)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-arrows6-red.rmdoc) |
 (red)<br>
