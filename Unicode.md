@@ -1,5 +1,6 @@
 [Home](home) &#x21D2; [Unicode](Unicode)
 
+- [Unicode U0000 ASCII-Latin](Unicode-U0000-ASCII-Latin)
 - [Unicode Arrows](Unicode-Arrows)
 - [Unicode Symbols](Unicode-Symbols)
 - [Unicode Number Forms](Unicode-Number-Forms)
