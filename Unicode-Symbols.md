@@ -21,15 +21,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-symbols-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-symbols-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-symbols-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-symbols-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-symbols-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-symbols-gray.rmn)
 (gray)
 
 ### Medium font
@@ -40,15 +37,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-symbols6-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-symbols6-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-symbols6-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-symbols6-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-symbols6-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-symbols6-gray.rmn)
 (gray)
 
 </details>

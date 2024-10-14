@@ -19,15 +19,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thickest-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thickest-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thickest-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thickest-gray.rmn)
 (gray)<br>
 $${\color{#000000}&#x2b9a;}$$
 [hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/hexagons-vertical.hcl)
@@ -47,15 +44,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-ethicker-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-ethicker-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-ethicker-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-ethicker-gray.rmn)
 (gray)
 
 </details>
@@ -73,15 +67,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thicker-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thicker-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thicker-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thicker-gray.rmn)
 (gray)
 
 </details>
@@ -99,15 +90,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thick-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thick-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thick-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thick-gray.rmn)
 (gray)
 
 </details>
@@ -125,15 +113,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-red.rmdoc)
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-medium-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-blue.rmdoc)
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-medium-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medium-gray.rmdoc)
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-medium-gray.rmn)
 (gray)
 
 </details>
@@ -151,15 +136,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-medthin-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-medthin-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-medthin-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-medthin-gray.rmn)
 (gray)
 
 </details>
@@ -177,15 +159,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thin-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thin-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thin-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thin-gray.rmn)
 (gray)
 
 </details>
@@ -203,15 +182,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thinner-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thinner-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/hexagons-vertical-thinner-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/hexagons-vertical-thinner-gray.rmn)
 (gray)
 
 </details>

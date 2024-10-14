@@ -23,15 +23,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats1-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats1-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats1-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats1-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats1-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats1-gray.rmn)
 (gray)
 
 #### Group 2 of 2
@@ -42,15 +39,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats2-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats2-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats2-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats2-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats2-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats2-gray.rmn)
 (gray)
 
 ### Medium font (all)
@@ -61,15 +55,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats6-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats6-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats6-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats6-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-dingbats6-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/unicode-dingbats6-gray.rmn)
 (gray)
 
 </details>

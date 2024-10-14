@@ -19,15 +19,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thickest-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thickest-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thickest-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thickest-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thickest-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thickest-gray.rmn)
 (gray)<br>
 $${\color{#000000}&#x2b9a;}$$
 [hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/octagons-horizontal.hcl)
@@ -47,15 +44,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-ethicker-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-ethicker-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-ethicker-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-ethicker-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-ethicker-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-ethicker-gray.rmn)
 (gray)
 
 </details>
@@ -73,15 +67,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thicker-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thicker-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thicker-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thicker-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thicker-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thicker-gray.rmn)
 (gray)
 
 </details>
@@ -99,15 +90,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thick-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thick-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thick-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thick-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thick-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thick-gray.rmn)
 (gray)
 
 </details>
@@ -125,15 +113,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-medium-red.rmdoc)
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-medium-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-medium-blue.rmdoc)
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-medium-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-medium-gray.rmdoc)
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-medium-gray.rmn)
 (gray)
 
 </details>
@@ -151,15 +136,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-medthin-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-medthin-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-medthin-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-medthin-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-medthin-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-medthin-gray.rmn)
 (gray)
 
 </details>
@@ -177,15 +159,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thin-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thin-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thin-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thin-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thin-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thin-gray.rmn)
 (gray)
 
 </details>
@@ -203,15 +182,12 @@ $${\color{#000000}&#x2b9e;}$$
 (black)<br>
 $${\color{#c23132}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thinner-red.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thinner-red.rmn)
 (red)<br>
 $${\color{#304ae0}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thinner-blue.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thinner-blue.rmn)
 (blue)<br>
 $${\color{#909090}&#x2b9e;}$$
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-horizontal-thinner-gray.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-horizontal-thinner-gray.rmn)
 (gray)
 
 </details>
