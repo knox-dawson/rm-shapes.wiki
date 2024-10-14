@@ -1,7 +1,8 @@
 [Home](home) &#x21D2; [Unicode](Unicode)
 
 - [Unicode U0000 ASCII-Latin](Unicode-U0000-ASCII-Latin)
-- [Unicode Arrows](Unicode-Arrows)
+- [Unicode U2150 Number Forms](Unicode-U2150-Number-Forms)
+- [Unicode U2190 Arrows](Unicode-U2190-Arrows)
 - [Unicode Symbols](Unicode-Symbols)
 - [Unicode Number Forms](Unicode-Number-Forms)
 - [Unicode Math](Unicode-Math)
