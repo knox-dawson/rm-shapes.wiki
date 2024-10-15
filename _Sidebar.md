@@ -15,6 +15,7 @@
   - [Unicode-U2600-Miscellaneous-Symbols](Unicode-U2600-Miscellaneous-Symbols)
   - [Unicode-U2700-Dingbats](Unicode-U2700-Dingbats)
   - [Unicode-U2B00-Miscellaneous-Symbols-Arrows](Unicode-U2B00-Miscellaneous-Symbols-Arrows)
+  - [Unicode-U2A00-Supplemental-Mathematical-Operators](Unicode-U2A00-Supplemental-Mathematical-Operators)
 - [Post-it Notes](Post-it-Notes)
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
