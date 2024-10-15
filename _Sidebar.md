@@ -13,7 +13,7 @@
   - [Unicode-U25A0-Geometric-Shapes](Unicode-U25A0-Geometric-Shapes)
   - [Unicode-U2600-Miscellaneous-Symbols](Unicode-U2600-Miscellaneous-Symbols)
   - [Unicode-U2700-Dingbats](Unicode-U2700-Dingbats)
-  - [Unicode Symbols](Unicode-Symbols)
+  - [Unicode-U2B00-Miscellaneous-Symbols-Arrows](Unicode-U2B00-Miscellaneous-Symbols-Arrows)
   - [Unicode Math](Unicode-Math)
 - [Post-it Notes](Post-it-Notes)
 - [Basic Shapes](Basic-Shapes)
