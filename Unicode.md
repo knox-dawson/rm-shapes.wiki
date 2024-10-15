@@ -7,6 +7,6 @@
 - [Unicode-U2460-Enclosed-Alphanumerics](Unicode-U2460-Enclosed-Alphanumerics)
 - [Unicode-U25A0-Geometric-Shapes](Unicode-U25A0-Geometric-Shapes)
 - [Unicode-U2600-Miscellaneous-Symbols](Unicode-U2600-Miscellaneous-Symbols)
+- [Unicode-U2700-Dingbats](Unicode-U2700-Dingbats)
 - [Unicode Symbols](Unicode-Symbols)
 - [Unicode Math](Unicode-Math)
-- [Unicode Dingbats](Unicode-Dingbats)
