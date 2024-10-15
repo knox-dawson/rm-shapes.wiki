@@ -668,7 +668,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Number Forms](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2200-mathematical-operators.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U2200-mathematical-operators.png)
+[![Mathematical Operators](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2200-mathematical-operators.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U2200-mathematical-operators.png)
 
 </details>
 

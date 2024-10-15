@@ -1314,7 +1314,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode ASCII](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U0000-ascii.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U0000-ascii.png)
+[![Basic Latin ASCII](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U0000-ascii.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U0000-ascii.png)
 
 ### U0080-U00FF Latin 1
 

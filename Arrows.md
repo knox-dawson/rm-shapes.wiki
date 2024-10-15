@@ -5,8 +5,9 @@
 > See also
 >
 > * [Font Awesome Solid](Font-Awesome-Solid)
-> * [Unicode Arrows](Unicode-Arrows)
-> * [Unicode Dingbats](Unicode-Dingbats)
+> * [Unicode U2190 Arrows](Unicode-U2190-Arrows)
+> * [Unicode U2700 Dingbats](Unicode-U2700-Dingbats)
+> * [Unicode U2B00 Miscellaneous Symbols Arrows](Unicode-U2B00-Miscellaneous-Symbols-Arrows)
 > ---
 
 > [!TIP]

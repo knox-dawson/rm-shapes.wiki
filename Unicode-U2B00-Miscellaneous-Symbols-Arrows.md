@@ -669,7 +669,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Number Forms](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2B00-symbols-arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U2B00-symbols-arrows.png)
+[![Unicode Miscellaneous Symbols and Arrows](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2B00-symbols-arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U2B00-symbols-arrows.png)
 
 </details>
 

@@ -411,7 +411,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Number Forms](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2460-enclosed-alphanumeric.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U2460-enclosed-alphanumeric.png)
+[![Unicode Enclosed Alphanumerics](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2460-enclosed-alphanumeric.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U2460-enclosed-alphanumeric.png)
 
 </details>
 

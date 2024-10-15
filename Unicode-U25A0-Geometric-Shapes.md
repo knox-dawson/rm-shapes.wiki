@@ -282,7 +282,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Number Forms](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U25A0-geometric.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U25A0-geometric.png)
+[![Unicode Geometric Shapes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U25A0-geometric.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U25A0-geometric.png)
 
 </details>
 

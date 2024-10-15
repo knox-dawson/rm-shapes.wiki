@@ -970,7 +970,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Number Forms](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2300-technical.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U2300-technical.png)
+[![Unicode Miscellaneous Technical](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2300-technical.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U2300-technical.png)
 
 </details>
 
