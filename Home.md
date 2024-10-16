@@ -14,5 +14,6 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 - [Pentagons](Pentagons)
 - [Hexagons Horizontal](Hexagons-Horizontal)
 - [Hexagons Vertical](Hexagons-Vertical)
+- [Septagons](Septagons)
 - [Octagons Horizontal](Octagons-Horizontal)
 - [Octagons Vertical](Octagons-Vertical)

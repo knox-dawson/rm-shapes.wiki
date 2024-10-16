@@ -25,5 +25,6 @@
 - [Pentagons](Pentagons)
 - [Hexagons Horizontal](Hexagons-Horizontal)
 - [Hexagons Vertical](Hexagons-Vertical)
+- [Septagons](Septagons)
 - [Octagons Horizontal](Octagons-Horizontal)
 - [Octagons Vertical](Octagons-Vertical)
