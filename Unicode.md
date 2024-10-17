@@ -9,5 +9,5 @@
 - [Unicode-U25A0-Geometric-Shapes](Unicode-U25A0-Geometric-Shapes)
 - [Unicode-U2600-Miscellaneous-Symbols](Unicode-U2600-Miscellaneous-Symbols)
 - [Unicode-U2700-Dingbats](Unicode-U2700-Dingbats)
-- [Unicode-U2B00-Miscellaneous-Symbols-Arrows](Unicode-U2B00-Miscellaneous-Symbols-Arrows)
 - [Unicode-U2A00-Supplemental-Mathematical-Operators](Unicode-U2A00-Supplemental-Mathematical-Operators)
+- [Unicode-U2B00-Miscellaneous-Symbols-Arrows](Unicode-U2B00-Miscellaneous-Symbols-Arrows)
