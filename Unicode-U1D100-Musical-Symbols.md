@@ -582,7 +582,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Arrows](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U2190-arrows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U2190-arrows.png)
+[![Unicode Musical Symbols](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1D100-musical-symbol.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1D100-musical-symbol.png)
 
 </details>
 
