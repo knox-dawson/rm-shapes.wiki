@@ -2432,7 +2432,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Arrows](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1D400-math-a.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1D400-math-a.png)
+[![Unicode Mathematical Alphanumeric Symbols](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1D400-math-a.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1D400-math-a.png)
 
 <details>
 <summary>Download</summary>
@@ -2443,7 +2443,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Arrows](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1D400-math-b.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1D400-math-b.png)
+[![Unicode Mathematical Alphanumeric Symbols](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1D400-math-b.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1D400-math-b.png)
 
 <details>
 <summary>Download</summary>
@@ -2454,7 +2454,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Arrows](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1D400-math-c.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1D400-math-c.png)
+[![Unicode Mathematical Alphanumeric Symbols](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1D400-math-c.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1D400-math-c.png)
 
 <details>
 <summary>Download</summary>
@@ -2465,7 +2465,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Arrows](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1D400-math-d.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1D400-math-d.png)
+[![Unicode Mathematical Alphanumeric Symbols](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1D400-math-d.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1D400-math-d.png)
 
 </details>
 
