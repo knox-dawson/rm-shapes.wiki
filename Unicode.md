@@ -14,3 +14,4 @@
 - [Unicode U1D100 Musical Symbols](Unicode-U1D100-Musical-Symbols)
 - [Unicode U1D400 Mathematical Alphanumeric Symbols](Unicode-U1D400-Mathematical-Alphanumeric-Symbols)
 - [Unicode U1F000 Mahjong Tiles](Unicode-U1F000-Mahjong-Tiles)
+- [Unicode U1F030 Domino Tiles](Unicode-U1F030-Domino-Tiles)
