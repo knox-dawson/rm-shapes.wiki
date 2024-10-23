@@ -20,3 +20,4 @@
 - [Unicode U1F300 Miscellaneous Symbols Pictographs](Unicode-U1F300-Miscellaneous-Symbols-Pictographs)
 - [Unicode U1F650 Ornamental Dingbats](Unicode-U1F650-Ornamental-Dingbats)
 - [Unicode U1F680 Transport Map Symbols](Unicode-U1F680-Transport-Map-Symbols)
+- [Unicode U1F780 Geometric Shapes Extended](Unicode-U1F780-Geometric-Shapes-Extended)
