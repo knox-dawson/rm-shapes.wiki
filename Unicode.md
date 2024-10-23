@@ -15,3 +15,4 @@
 - [Unicode U1D400 Mathematical Alphanumeric Symbols](Unicode-U1D400-Mathematical-Alphanumeric-Symbols)
 - [Unicode U1F000 Mahjong Tiles](Unicode-U1F000-Mahjong-Tiles)
 - [Unicode U1F030 Domino Tiles](Unicode-U1F030-Domino-Tiles)
+- [Unicode U1F0A0 Playing Cards](Unicode-U1F0A0-Playing-Cards)
