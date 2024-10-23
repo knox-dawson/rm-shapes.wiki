@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Unicode](Unicode) &#x21D2; [Unicode-U1F100-Enclosed-Alphanumeric-Supplement](Unicode-U1F100-Enclosed-Alphanumeric-Supplement)
+[Home](home) &#x21D2; [Unicode](Unicode) &#x21D2; [Unicode U1F100 Enclosed Alphanumeric Supplement](Unicode-U1F100-Enclosed-Alphanumeric-Supplement)
 
 <details>
 <summary>Usage Tips ...</summary>
@@ -414,7 +414,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Mahjong Titles](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1F100-enclosed-alphanumeric.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1F100-enclosed-alphanumeric.png)
+[![Unicode Enclosed Alphanumeric Supplement](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1F100-enclosed-alphanumeric.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1F100-enclosed-alphanumeric.png)
 
 </details>
 

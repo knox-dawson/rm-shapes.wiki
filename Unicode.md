@@ -17,3 +17,4 @@
 - [Unicode U1F030 Domino Tiles](Unicode-U1F030-Domino-Tiles)
 - [Unicode U1F0A0 Playing Cards](Unicode-U1F0A0-Playing-Cards)
 - [Unicode U1F100 Enclosed Alphanumeric Supplement](Unicode-U1F100-Enclosed-Alphanumeric-Supplement)
+- [Unicode U1F300 Miscellaneous Symbols Pictographs](Unicode-U1F300-Miscellaneous-Symbols-Pictographs)

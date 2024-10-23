@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Unicode](Unicode) &#x21D2; [Unicode-U1F0A0-Playing-Cards](Unicode-U1F0A0-Playing-Cards)
+[Home](home) &#x21D2; [Unicode](Unicode) &#x21D2; [Unicode U1F0A0 Playing Cards](Unicode-U1F0A0-Playing-Cards)
 
 <details>
 <summary>Usage Tips ...</summary>
