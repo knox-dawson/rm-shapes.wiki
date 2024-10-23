@@ -12,7 +12,7 @@
 
 </details>
 
-## Unicode U1F300-U1F3FF Miscellaneous Symbols Pictographs
+## Unicode U1F300-U1F3FF Miscellaneous Symbols and Pictographs
 
 ### U1F30D-U1F334
 
@@ -189,7 +189,7 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Reference Charts</summary>
 
-### U1F300-U1F3FF Miscellaneous Symbols Pictographs
+### U1F300-U1F3FF Miscellaneous Symbols and Pictographs
 
 <details>
 <summary>Download</summary>
@@ -199,7 +199,7 @@ $${\color{#000000}&#x2b9e;}$$
 
 </details>
 
-[![Unicode Miscellaneous Symbols Pictographs](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1F300-symbols-pictographs.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1F300-symbols-pictographs.png)
+[![Unicode Miscellaneous Symbols and Pictographs](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/U1F300-symbols-pictographs.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/U1F300-symbols-pictographs.png)
 
 </details>
 
