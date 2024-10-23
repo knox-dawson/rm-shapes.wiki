@@ -1,12 +1,16 @@
 [Home](home) &#x21D2; [Unicode](Unicode) &#x21D2; [Unicode U2B00 Miscellaneous Symbols Arrows](Unicode-U2B00-Miscellaneous-Symbols-Arrows)
 
-> [!TIP]
->
+<details>
+<summary>Usage Tips ...</summary>
+
+<p>
+
 > * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
 > * Click the links to download the files.
 > * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
-> ---
+
+</details>
 
 ## Unicode U2B00-U2BFF Miscellaneous Symbols and Arrows
 

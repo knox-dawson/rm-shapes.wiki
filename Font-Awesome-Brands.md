@@ -1,14 +1,18 @@
 [Home](home) &#x21D2; [Font Awesome](Font-Awesome) &#x21D2; [Font Awesome Brands](Font-Awesome-Brands)
 
-[0-9](#0-9) | [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z)
+<details>
+<summary>Usage Tips ...</summary>
 
-> [!TIP]
->
+<p>
+
 > * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
 > * Click the links to download the files.
 > * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
-> ---
+
+</details>
+
+[0-9](#0-9) | [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z)
 
 ## 0-9
 

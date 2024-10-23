@@ -1,12 +1,16 @@
 [Home](home) &#x21D2; [Unicode](Unicode) &#x21D2; [Unicode U2150 Number Forms](Unicode-U2150-Number-Forms)
 
-> [!TIP]
->
+<details>
+<summary>Usage Tips ...</summary>
+
+<p>
+
 > * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
 > * Click the links to download the files.
 > * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
 > * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
-> ---
+
+</details>
 
 ## Unicode U2150-U21BF Number Forms
 
