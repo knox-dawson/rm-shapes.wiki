@@ -8,6 +8,7 @@
 > * [Unicode U2190 Arrows](Unicode-U2190-Arrows)
 > * [Unicode U2700 Dingbats](Unicode-U2700-Dingbats)
 > * [Unicode U2B00 Miscellaneous Symbols Arrows](Unicode-U2B00-Miscellaneous-Symbols-Arrows)
+> * [Unicode U1F800 Supplemental Arrows-C](Unicode-U1F800-Supplemental-Arrows-C)
 > ---
 
 <details>

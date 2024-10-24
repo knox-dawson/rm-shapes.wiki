@@ -22,3 +22,4 @@
 - [Unicode U1F680 Transport Map Symbols](Unicode-U1F680-Transport-Map-Symbols)
 - [Unicode U1F780 Geometric Shapes Extended](Unicode-U1F780-Geometric-Shapes-Extended)
 - [Unicode U1F800 Supplemental Arrows-C](Unicode-U1F800-Supplemental-Arrows-C)
+- [Unicode U1FA00 Chess Symbols](Unicode-U1FA00-Chess-Symbols)
