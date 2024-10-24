@@ -1,5 +1,12 @@
 [Home](home) &#x21D2; [Unicode](Unicode) &#x21D2; [Unicode U1FA00 Chess Symbols](Unicode-U1FA00-Chess-Symbols)
 
+> [!NOTE]
+>
+> See also
+>
+> * [Unicode U2600 Miscellaneous Symbols](Unicode-U2600-Miscellaneous-Symbols) (for standard chess pieces)
+> ---
+
 <details>
 <summary>Usage Tips ...</summary>
 

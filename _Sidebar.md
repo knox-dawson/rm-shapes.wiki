@@ -28,6 +28,7 @@
   - [Unicode U1F780 Geometric Shapes Extended](Unicode-U1F780-Geometric-Shapes-Extended)
   - [Unicode U1F800 Supplemental Arrows-C](Unicode-U1F800-Supplemental-Arrows-C)
   - [Unicode U1FA00 Chess Symbols](Unicode-U1FA00-Chess-Symbols)
+  - [Unicode U1FA70 Symbols Pictographs Extended-A](Unicode-U1FA70-Symbols-Pictographs-Extended-A)
 - [Post-it Notes](Post-it-Notes)
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
