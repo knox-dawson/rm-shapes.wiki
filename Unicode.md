@@ -24,3 +24,4 @@
 - [Unicode U1F800 Supplemental Arrows-C](Unicode-U1F800-Supplemental-Arrows-C)
 - [Unicode U1FA00 Chess Symbols](Unicode-U1FA00-Chess-Symbols)
 - [Unicode U1FA70 Symbols Pictographs Extended-A](Unicode-U1FA70-Symbols-Pictographs-Extended-A)
+- [Unicode U1FB00 Symbols Legacy Computing](Unicode-U1FB00-Symbols-Legacy-Computing)
