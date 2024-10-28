@@ -6,6 +6,7 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 - [Font Awesome](Font-Awesome)
 - [Unicode](Unicode)
 - [Post-it Notes](Post-it-Notes)
+- [Flowchart](Flowchart)
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
 - [Triangles Equilateral](Triangles-Equilateral)

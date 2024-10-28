@@ -31,6 +31,7 @@
   - [Unicode U1FA70 Symbols Pictographs Extended-A](Unicode-U1FA70-Symbols-Pictographs-Extended-A)
   - [Unicode U1FB00 Symbols Legacy Computing](Unicode-U1FB00-Symbols-Legacy-Computing)
 - [Post-it Notes](Post-it-Notes)
+- [Flowchart](Flowchart)
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
 - [Triangles Equilateral](Triangles-Equilateral)
