@@ -32,6 +32,7 @@
   - [Unicode U1FB00 Symbols Legacy Computing](Unicode-U1FB00-Symbols-Legacy-Computing)
 - [Post-it Notes](Post-it-Notes)
 - [Flowchart](Flowchart)
+- [Calendar](Calendar)
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
 - [Triangles Equilateral](Triangles-Equilateral)
