@@ -34,3 +34,25 @@
 
 [![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_monday_2024.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_monday_2024.png)
 
+## Calendar Sunday 2025
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_sunday_2025.rmdoc)
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_sunday_2025.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_sunday_2025.png)
+
+## Calendar Monday 2025
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_monday_2025.rmdoc)
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_monday_2025.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_monday_2025.png)
+
