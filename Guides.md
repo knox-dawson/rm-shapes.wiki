@@ -17,14 +17,14 @@
 <details>
 <summary>Download</summary>
 
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-center.rmdoc) (rm2 center)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-full.rmdoc) (rm2 full)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-right.rmdoc) (rm2 right)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-left.rmdoc) (rm2 left)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-center.rmdoc) (rmpro center)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-full.rmdoc) (rmpro full)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-right.rmdoc) (rmpro right)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-left.rmdoc) (rmpro left)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-center.rmdoc) (RM1/2 center)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-full.rmdoc) (RM1/2 full)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-right.rmdoc) (RM1/2 right)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-left.rmdoc) (RM1/2 left)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-center.rmdoc) (RMPro center)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-full.rmdoc) (RMPro full)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-right.rmdoc) (RMPro right)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-left.rmdoc) (RMPro left)
 
 </details>
 
@@ -39,14 +39,14 @@
 <details>
 <summary>Download</summary>
 
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-center.rmdoc) (rm2 center)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-full.rmdoc) (rm2 full)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-right.rmdoc) (rm2 right)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-left.rmdoc) (rm2 left)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-center.rmdoc) (rmpro center)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-full.rmdoc) (rmpro full)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-right.rmdoc) (rmpro right)
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-left.rmdoc) (rmpro left)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-center.rmdoc) (RM1/2 center)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-full.rmdoc) (RM1/2 full)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-right.rmdoc) (RM1/2 right)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-left.rmdoc) (RM1/2 left)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-center.rmdoc) (RMPro center)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-full.rmdoc) (RMPro full)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-right.rmdoc) (RMPro right)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-left.rmdoc) (RMPro left)
 
 </details>
 
