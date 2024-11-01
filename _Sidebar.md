@@ -33,6 +33,7 @@
 - [Post-it Notes](Post-it-Notes)
 - [Flowchart](Flowchart)
 - [Calendar](Calendar)
+- [Guides](Guides)
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
 - [Triangles Equilateral](Triangles-Equilateral)
