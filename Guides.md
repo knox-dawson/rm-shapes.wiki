@@ -1,0 +1,59 @@
+[Home](home) &#x21D2; [Guides](Guides)
+
+<details>
+<summary>Usage Tips ...</summary>
+
+<p>
+
+> * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
+> * Click the links to download the files.
+> * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
+> * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
+
+</details>
+
+## Rectangles, Center, Full, Right, Left
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-center.rmdoc) (rm2 center)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-full.rmdoc) (rm2 full)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-right.rmdoc) (rm2 right)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_rectangle-left.rmdoc) (rm2 left)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-center.rmdoc) (rmpro center)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-full.rmdoc) (rmpro full)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-right.rmdoc) (rmpro right)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_rectangle-left.rmdoc) (rmpro left)
+
+</details>
+
+[![Guides Rectangle Center](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_rectangle-center.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_rectangle-center.png)
+[![Guides Rectangle Full](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_rectangle-full.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_rectangle-full.png)
+
+[![Guides Rectangle Right](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_rectangle-right.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_rectangle-right.png)
+[![Guides Rectangle Left](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_rectangle-left.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_rectangle-left.png)
+
+## Four-up, Center, Full, Right, Left
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-center.rmdoc) (rm2 center)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-full.rmdoc) (rm2 full)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-right.rmdoc) (rm2 right)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_four-up-left.rmdoc) (rm2 left)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-center.rmdoc) (rmpro center)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-full.rmdoc) (rmpro full)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-right.rmdoc) (rmpro right)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_four-up-left.rmdoc) (rmpro left)
+
+</details>
+
+[![Guides Four-up Center](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_four-up-center.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_four-up-center.png)
+[![Guides Four-up Full](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_four-up-full.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_four-up-full.png)
+
+[![Guides Four-up Right](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_four-up-right.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_four-up-right.png)
+[![Guides Four-up Left](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_four-up-left.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_four-up-left.png)
+
+
