@@ -33,6 +33,8 @@
 - [Post-it Notes](Post-it-Notes)
 - [Flowchart](Flowchart)
 - [Calendar](Calendar)
+  - [Calendar Yearly](Calendar-Yearly)
+  - [Calendar Monthly](Calendar-Monthly)
 - [Guides](Guides)
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
