@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Triangles](Triangles) &#x21D2; [Triangles Right 345](Triangles-Right 345)
+[Home](home) &#x21D2; [Triangles](Triangles) &#x21D2; [Triangles Right 345](Triangles-Right-345)
 
 <details>
 <summary>Usage Tips ...</summary>
