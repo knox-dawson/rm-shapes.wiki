@@ -1,5 +1,7 @@
 - [Home](Home)
 - [Arrows](Arrows)
+- [Colors](Colors)
+  - [Colors 1](Colors-1)
 - [Font Awesome](Font-Awesome)
   - [Font Awesome Brands](Font-Awesome-Brands)
   - [Font Awesome Regular](Font-Awesome-Regular)
