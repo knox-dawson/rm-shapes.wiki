@@ -11,7 +11,7 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 - [Guides](Guides)
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
-- [Triangles Equilateral](Triangles-Equilateral)
+- [Triangles](Triangles)
 - [Squares](Squares)
 - [Diamonds](Diamonds)
 - [Pentagons](Pentagons)
