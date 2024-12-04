@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Triangles Equilateral](Triangles-Equilateral)
+[Home](home) &#x21D2; [Triangles](Triangles) &#x21D2; [Triangles Equilateral](Triangles-Equilateral)
 
 <details>
 <summary>Usage Tips ...</summary>

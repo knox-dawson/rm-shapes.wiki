@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Triangles Isosceles 45](Triangles-Isosceles-45)
+[Home](home) &#x21D2; [Triangles](Triangles) &#x21D2; [Triangles Isosceles 45](Triangles-Isosceles-45)
 
 <details>
 <summary>Usage Tips ...</summary>
