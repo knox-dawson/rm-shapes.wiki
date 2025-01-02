@@ -12,30 +12,6 @@
 
 </details>
 
-## Calendar Yearly Sunday 2024
-
-<details>
-<summary>Download</summary>
-
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_sunday_2024.rmdoc)
-* [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/cal_sunday_2024.rmn)
-
-</details>
-
-[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_sunday_2024.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_sunday_2024.png)
-
-## Calendar Yearly Monday 2024
-
-<details>
-<summary>Download</summary>
-
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_monday_2024.rmdoc)
-* [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/cal_monday_2024.rmn)
-
-</details>
-
-[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_monday_2024.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_monday_2024.png)
-
 ## Calendar Yearly Sunday 2025
 
 <details>
@@ -59,4 +35,28 @@
 </details>
 
 [![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_monday_2025.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_monday_2025.png)
+
+## Calendar Yearly Sunday 2024
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_sunday_2024.rmdoc)
+* [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/cal_sunday_2024.rmn)
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_sunday_2024.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_sunday_2024.png)
+
+## Calendar Yearly Monday 2024
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_monday_2024.rmdoc)
+* [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/cal_monday_2024.rmn)
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_monday_2024.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_monday_2024.png)
 
