@@ -8,3 +8,7 @@
 - [Colors 6 Purplish](Colors-6-Purplish)
 - [Colors 7 Orangish](Colors-7-Orangish)
 - [Colors 8 Mix](Colors-8-Mix)
+
+See also:
+
+[reMarkable Colors](https://docs.google.com/spreadsheets/d/1IyF_LM5BlgSH0SJxJV6NYXfFC1WdBesZhi3qlGpUHw0/edit?usp=sharing)
