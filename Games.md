@@ -1,3 +1,4 @@
 [Home](home) &#x21D2; [Games](Games)
 
 - [Chess](Chess)
+- [Checkers](Checkers)
