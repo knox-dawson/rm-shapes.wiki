@@ -2,3 +2,4 @@
 
 - [Chess](Chess)
 - [Checkers](Checkers)
+- [Go](Go)
