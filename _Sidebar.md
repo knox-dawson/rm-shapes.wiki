@@ -12,6 +12,7 @@
 - [Games](Games)
   - [Chess](Chess)
   - [Checkers](Checkers)
+  - [Go](Go)
 - [Font Awesome](Font-Awesome)
   - [Font Awesome Brands](Font-Awesome-Brands)
   - [Font Awesome Regular](Font-Awesome-Regular)
