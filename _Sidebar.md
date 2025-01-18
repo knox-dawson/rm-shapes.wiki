@@ -13,6 +13,7 @@
   - [Chess](Chess)
   - [Checkers](Checkers)
   - [Go](Go)
+  - [Chinese Checkers](ChineseCheckers)
 - [Font Awesome](Font-Awesome)
   - [Font Awesome Brands](Font-Awesome-Brands)
   - [Font Awesome Regular](Font-Awesome-Regular)

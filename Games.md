@@ -3,3 +3,4 @@
 - [Chess](Chess)
 - [Checkers](Checkers)
 - [Go](Go)
+- [Chinese Checkers](ChineseCheckers)
