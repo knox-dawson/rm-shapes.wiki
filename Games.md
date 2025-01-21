@@ -4,3 +4,4 @@
 - [Checkers](Checkers)
 - [Go](Go)
 - [Chinese Checkers](ChineseCheckers)
+- [Dominoes](Dominoes)
