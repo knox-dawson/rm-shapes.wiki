@@ -15,6 +15,7 @@
   - [Go](Go)
   - [Chinese Checkers](ChineseCheckers)
   - [Dominoes](Dominoes)
+  - [Mahjong](Mahjong)
 - [Font Awesome](Font-Awesome)
   - [Font Awesome Brands](Font-Awesome-Brands)
   - [Font Awesome Regular](Font-Awesome-Regular)

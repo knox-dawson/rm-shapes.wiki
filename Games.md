@@ -5,3 +5,4 @@
 - [Go](Go)
 - [Chinese Checkers](ChineseCheckers)
 - [Dominoes](Dominoes)
+- [Mahjong](Mahjong)
