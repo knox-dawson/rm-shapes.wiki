@@ -16,6 +16,7 @@
   - [Chinese Checkers](ChineseCheckers)
   - [Dominoes](Dominoes)
   - [Mahjong](Mahjong)
+  - [Playing Cards](Playing-Cards)
 - [Font Awesome](Font-Awesome)
   - [Font Awesome Brands](Font-Awesome-Brands)
   - [Font Awesome Regular](Font-Awesome-Regular)

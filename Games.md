@@ -6,3 +6,4 @@
 - [Chinese Checkers](ChineseCheckers)
 - [Dominoes](Dominoes)
 - [Mahjong](Mahjong)
+- [Playing Cards](Playing-Cards)
