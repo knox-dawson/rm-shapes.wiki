@@ -1,5 +1,14 @@
 [Home](home) &#x21D2; [Alphabets and Numbers](Alphabets-Numbers) &#x21D2; [Alphabets](Alphabets)
 
+> [!NOTE]
+>
+> See also
+>
+> * [Unicode U0000 ASCII Latin](Unicode-U0000-ASCII-Latin) for extended characters
+> * [Unicode U2460 Enclosed Alphanumerics](Unicode-U2460-Enclosed-Alphanumerics)
+> * [Unicode U1F100 Enclosed Alphanumeric Supplement](Unicode-U1F100-Enclosed-Alphanumeric-Supplement)
+> ---
+
 <details>
 <summary>Usage Tips ...</summary>
 
@@ -48,6 +57,13 @@
 </details>
 
 [![Alphabet 1d](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-1d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-1d-Lowercase.png)
+
+> [!NOTE]
+>
+> The extended characters in the following ASCII pages match the font in this alphabet set.
+>
+> * [Unicode U0000 ASCII Latin](Unicode-U0000-ASCII-Latin)
+> ---
 
 ## Alphabet 2
 

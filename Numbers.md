@@ -1,5 +1,12 @@
 [Home](home) &#x21D2; [Alphabets and Numbers](Alphabets-Numbers) &#x21D2; [Numbers](Numbers)
 
+> [!NOTE]
+>
+> See also
+>
+> * [Unicode U2150 Number Forms](Unicode-U2150-Number-Forms) for (some) fractions
+> ---
+
 <details>
 <summary>Usage Tips ...</summary>
 
