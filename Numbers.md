@@ -5,6 +5,8 @@
 > See also
 >
 > * [Unicode U2150 Number Forms](Unicode-U2150-Number-Forms) for (some) fractions
+> * [Unicode U2460 Enclosed Alphanumerics](Unicode-U2460-Enclosed-Alphanumerics)
+> * [Unicode U1F100 Enclosed Alphanumeric Supplement](Unicode-U1F100-Enclosed-Alphanumeric-Supplement)
 > ---
 
 <details>
