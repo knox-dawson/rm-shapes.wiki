@@ -13,7 +13,10 @@
 
 ## Colors 9 Skin Tones Rydia 1
 
-From: https://www.reddit.com/user/makingbutter2/ => https://www.reddit.com/r/RemarkableTablet/comments/1izbh7n/complete_skin_tone_guide/
+From:
+
+  * https://www.reddit.com/user/makingbutter2/
+  * https://www.reddit.com/r/RemarkableTablet/comments/1izbh7n/complete_skin_tone_guide/
 
 <details>
 <summary>Download</summary>
