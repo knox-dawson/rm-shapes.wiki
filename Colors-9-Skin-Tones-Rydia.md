@@ -20,5 +20,5 @@
 
 </details>
 
-[![Colors-9-Skin-Tones-Rydia](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-9-Skin-Tones-Rydia-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-9-Skin-Tones-Rydia1.png)
+[![complete-skin-tone-guide-1.png](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/complete-skin-tone-guide-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/complete-skin-tone-guide-1.png) [![Colors 9 Skin Tones Rydia 1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-9-Skin-Tones-Rydia-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-9-Skin-Tones-Rydia-1.png)
 
