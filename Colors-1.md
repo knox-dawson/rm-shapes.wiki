@@ -16,7 +16,8 @@
 <details>
 <summary>Download</summary>
 
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/colors-1.rmdoc)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/colors-1.rmdoc) Squares
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-1-Dots.rmdoc) Dots
 
 </details>
 
