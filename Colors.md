@@ -8,6 +8,7 @@
 - [Colors 6 Purplish](Colors-6-Purplish)
 - [Colors 7 Orangish](Colors-7-Orangish)
 - [Colors 8 Mix](Colors-8-Mix)
+- [Colors 9 Skin Tones Rydia](Colors-9-Skin-Tones-Rydia)
 
 See also:
 
