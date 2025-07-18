@@ -16,44 +16,44 @@
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest.rmdoc) |
 (black)<br>
-$${\color{#c23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest-red.rmdoc) |
 (red)<br>
-$${\color{#304ae0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest-gray.rmdoc) |
 (gray)
 <br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest-green.rmdoc) |
 (green)
 <br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest-yellow.rmdoc) |
 (yellow)
 <br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest-cyan.rmdoc) |
 (cyan)
 <br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest-magenta.rmdoc) |
 (magenta)
 <br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest-pink.rmdoc) |
 (pink)
 <br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest-lightgreen.rmdoc) |
 (lightgreen)
 <br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thickest-lightyellow.rmdoc) |
 (lightyellow)<br>
 $${\color{#000000}&#x2b9a;}$$
@@ -68,44 +68,44 @@ $${\color{#000000}&#x2b9a;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker.rmdoc) |
 (black)<br>
-$${\color{#c23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker-red.rmdoc) |
 (red)<br>
-$${\color{#304ae0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker-gray.rmdoc) |
 (gray)
 <br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker-green.rmdoc) |
 (green)
 <br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker-yellow.rmdoc) |
 (yellow)
 <br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker-cyan.rmdoc) |
 (cyan)
 <br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker-magenta.rmdoc) |
 (magenta)
 <br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker-pink.rmdoc) |
 (pink)
 <br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker-lightgreen.rmdoc) |
 (lightgreen)
 <br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-ethicker-lightyellow.rmdoc) |
 (lightyellow)
 
@@ -118,44 +118,44 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker.rmdoc) |
 (black)<br>
-$${\color{#c23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker-red.rmdoc) |
 (red)<br>
-$${\color{#304ae0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker-gray.rmdoc) |
 (gray)
 <br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker-green.rmdoc) |
 (green)
 <br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker-yellow.rmdoc) |
 (yellow)
 <br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker-cyan.rmdoc) |
 (cyan)
 <br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker-magenta.rmdoc) |
 (magenta)
 <br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker-pink.rmdoc) |
 (pink)
 <br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker-lightgreen.rmdoc) |
 (lightgreen)
 <br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thicker-lightyellow.rmdoc) |
 (lightyellow)
 
@@ -168,44 +168,44 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick.rmdoc) |
 (black)<br>
-$${\color{#c23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick-red.rmdoc) |
 (red)<br>
-$${\color{#304ae0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick-gray.rmdoc) |
 (gray)
 <br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick-green.rmdoc) |
 (green)
 <br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick-yellow.rmdoc) |
 (yellow)
 <br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick-cyan.rmdoc) |
 (cyan)
 <br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick-magenta.rmdoc) |
 (magenta)
 <br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick-pink.rmdoc) |
 (pink)
 <br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick-lightgreen.rmdoc) |
 (lightgreen)
 <br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thick-lightyellow.rmdoc) |
 (lightyellow)
 
@@ -218,44 +218,44 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium.rmdoc) |
 (black)<br>
-$${\color{#c23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium-red.rmdoc)
 (red)<br>
-$${\color{#304ae0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium-blue.rmdoc)
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium-gray.rmdoc)
 (gray)
 <br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium-green.rmdoc) |
 (green)
 <br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium-yellow.rmdoc) |
 (yellow)
 <br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium-cyan.rmdoc) |
 (cyan)
 <br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium-magenta.rmdoc) |
 (magenta)
 <br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium-pink.rmdoc) |
 (pink)
 <br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium-lightgreen.rmdoc) |
 (lightgreen)
 <br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medium-lightyellow.rmdoc) |
 (lightyellow)
 
@@ -268,44 +268,44 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin.rmdoc) |
 (black)<br>
-$${\color{#c23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin-red.rmdoc) |
 (red)<br>
-$${\color{#304ae0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin-gray.rmdoc) |
 (gray)
 <br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin-green.rmdoc) |
 (green)
 <br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin-yellow.rmdoc) |
 (yellow)
 <br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin-cyan.rmdoc) |
 (cyan)
 <br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin-magenta.rmdoc) |
 (magenta)
 <br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin-pink.rmdoc) |
 (pink)
 <br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin-lightgreen.rmdoc) |
 (lightgreen)
 <br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-medthin-lightyellow.rmdoc) |
 (lightyellow)
 
@@ -318,44 +318,44 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin.rmdoc) |
 (black)<br>
-$${\color{#c23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin-red.rmdoc) |
 (red)<br>
-$${\color{#304ae0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin-gray.rmdoc) |
 (gray)
 <br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin-green.rmdoc) |
 (green)
 <br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin-yellow.rmdoc) |
 (yellow)
 <br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin-cyan.rmdoc) |
 (cyan)
 <br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin-magenta.rmdoc) |
 (magenta)
 <br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin-pink.rmdoc) |
 (pink)
 <br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin-lightgreen.rmdoc) |
 (lightgreen)
 <br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thin-lightyellow.rmdoc) |
 (lightyellow)
 
@@ -368,44 +368,44 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner.rmdoc) |
 (black)<br>
-$${\color{#c23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner-red.rmdoc) |
 (red)<br>
-$${\color{#304ae0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner-gray.rmdoc) |
 (gray)
 <br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner-green.rmdoc) |
 (green)
 <br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner-yellow.rmdoc) |
 (yellow)
 <br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner-cyan.rmdoc) |
 (cyan)
 <br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner-magenta.rmdoc) |
 (magenta)
 <br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner-pink.rmdoc) |
 (pink)
 <br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner-lightgreen.rmdoc) |
 (lightgreen)
 <br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/triangles-right-45-thinner-lightyellow.rmdoc) |
 (lightyellow)
 

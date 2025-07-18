@@ -19,37 +19,37 @@
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92.rmdoc) |
 (black)<br>
-$${\color{#C23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92-red.rmdoc) |
 (red)<br>
-$${\color{#304AE0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92-gray.rmdoc) |
 (gray)<br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92-green.rmdoc) |
 (green)<br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92-yellow.rmdoc) |
 (yellow)<br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92-cyan.rmdoc) |
 (cyan)<br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92-magenta.rmdoc) |
 (magenta)<br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92-pink.rmdoc) |
 (pink)<br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92-lightgreen.rmdoc) |
 (lightgreen)<br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA70-1FA92-lightyellow.rmdoc) |
 (lightyellow)<br>
 
@@ -62,37 +62,37 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4.rmdoc) |
 (black)<br>
-$${\color{#C23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4-red.rmdoc) |
 (red)<br>
-$${\color{#304AE0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4-gray.rmdoc) |
 (gray)<br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4-green.rmdoc) |
 (green)<br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4-yellow.rmdoc) |
 (yellow)<br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4-cyan.rmdoc) |
 (cyan)<br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4-magenta.rmdoc) |
 (magenta)<br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4-pink.rmdoc) |
 (pink)<br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4-lightgreen.rmdoc) |
 (lightgreen)<br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FA93-1FAA4-lightyellow.rmdoc) |
 (lightyellow)<br>
 
@@ -105,37 +105,37 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3.rmdoc) |
 (black)<br>
-$${\color{#C23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3-red.rmdoc) |
 (red)<br>
-$${\color{#304AE0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3-gray.rmdoc) |
 (gray)<br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3-green.rmdoc) |
 (green)<br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3-yellow.rmdoc) |
 (yellow)<br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3-cyan.rmdoc) |
 (cyan)<br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3-magenta.rmdoc) |
 (magenta)<br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3-pink.rmdoc) |
 (pink)<br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3-lightgreen.rmdoc) |
 (lightgreen)<br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAA5-1FAD3-lightyellow.rmdoc) |
 (lightyellow)<br>
 
@@ -148,37 +148,37 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6.rmdoc) |
 (black)<br>
-$${\color{#C23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6-red.rmdoc) |
 (red)<br>
-$${\color{#304AE0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6-gray.rmdoc) |
 (gray)<br>
-$${\color{#91Da71}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6-green.rmdoc) |
 (green)<br>
-$${\color{#FAE719}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6-yellow.rmdoc) |
 (yellow)<br>
-$${\color{#74D2E8}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6-cyan.rmdoc) |
 (cyan)<br>
-$${\color{#C07FD2}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6-magenta.rmdoc) |
 (magenta)<br>
-$${\color{#FF55CF}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6-pink.rmdoc) |
 (pink)<br>
-$${\color{#A9FA5C}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6-lightgreen.rmdoc) |
 (lightgreen)<br>
-$${\color{#FEFD60}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/unicode-1FAD4-1FAD6-lightyellow.rmdoc) |
 (lightyellow)<br>
 
@@ -194,7 +194,7 @@ $${\color{#FEFD60}&#x2b9e;}$$
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/U1FA70-symbols-pictographs.rmdoc)
 
 </details>

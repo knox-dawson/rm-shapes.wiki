@@ -17,17 +17,17 @@
 <details>
 <summary>Download</summary>
 
-$${\color{#000000}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes.rmdoc) |
 [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/shapes.rmn)
 (black)<br>
-$${\color{#c23132}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes-red.rmdoc) |
 (red)<br>
-$${\color{#304ae0}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes-blue.rmdoc) |
 (blue)<br>
-$${\color{#909090}&#x2b9e;}$$
+&#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/shapes-gray.rmdoc) |
 (gray)<br>
 $${\color{#000000}&#x2b9a;}$$
