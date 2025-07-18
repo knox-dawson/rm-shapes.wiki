@@ -9,6 +9,7 @@
 - [Colors 7 Orangish](Colors-7-Orangish)
 - [Colors 8 Mix](Colors-8-Mix)
 - [Colors 9 Skin Tones Rydia](Colors-9-Skin-Tones-Rydia)
+- [Colors 10 Highlighter](Colors-10-Highlighter)
 
 See also:
 
