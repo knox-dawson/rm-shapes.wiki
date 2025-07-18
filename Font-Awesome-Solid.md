@@ -11,6 +11,13 @@
 
 </details>
 
+Below are links that allow you to download each page as a separate notebook.  If instead, you want one notebook with all the pages ...
+
+* [Solid SVG combined (rmdoc) -- 151 pages 2.4M](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/solid-svg-combined.rmdoc) |
+* [Solid PNG combined (rmdoc) -- 151 pages 57M](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/solid-png-combined.rmdoc) |
+
+("SVG" means the "hollow" versions, which are svg renderings of the fonts and take up less space.  "PNG" means the filled versions, which are rendered after converting each character to png image.)
+
 [0-9](#0-9) | [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z)
 
 ## 0-9
