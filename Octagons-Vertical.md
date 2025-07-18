@@ -5,10 +5,9 @@
 
 <p>
 
-> * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
+> * To use, upload the `.rmdoc` files to your [reMarkable](https://remarkable.com/) tablet.
 > * Click the links to download the files.
 > * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
-> * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 
 </details>
 
@@ -19,7 +18,6 @@
 
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-thickest.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-vertical-thickest.rmn)
 (black)<br>
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-thickest-red.rmdoc) |
@@ -72,7 +70,6 @@ $${\color{#000000}&#x2b9a;}$$
 
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-ethicker.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-vertical-ethicker.rmn)
 (black)<br>
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-ethicker-red.rmdoc) |
@@ -123,7 +120,6 @@ $${\color{#000000}&#x2b9a;}$$
 
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-thicker.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-vertical-thicker.rmn)
 (black)<br>
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-thicker-red.rmdoc) |
@@ -174,7 +170,6 @@ $${\color{#000000}&#x2b9a;}$$
 
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-thick.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-vertical-thick.rmn)
 (black)<br>
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-thick-red.rmdoc) |
@@ -225,7 +220,6 @@ $${\color{#000000}&#x2b9a;}$$
 
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-medium.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-vertical-medium.rmn)
 (black)<br>
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-medium-red.rmdoc)
@@ -276,7 +270,6 @@ $${\color{#000000}&#x2b9a;}$$
 
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-medthin.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-vertical-medthin.rmn)
 (black)<br>
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-medthin-red.rmdoc) |
@@ -327,7 +320,6 @@ $${\color{#000000}&#x2b9a;}$$
 
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-thin.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-vertical-thin.rmn)
 (black)<br>
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-thin-red.rmdoc) |
@@ -378,7 +370,6 @@ $${\color{#000000}&#x2b9a;}$$
 
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-thinner.rmdoc) |
-[rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/octagons-vertical-thinner.rmn)
 (black)<br>
 &#x2b9e;
 [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/octagons-vertical-thinner-red.rmdoc) |

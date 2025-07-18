@@ -5,10 +5,9 @@
 
 <p>
 
-> * To use, upload the `.rmdoc` or `.rmn` files to your [reMarkable](https://remarkable.com/) tablet.
+> * To use, upload the `.rmdoc` files to your [reMarkable](https://remarkable.com/) tablet.
 > * Click the links to download the files.
 > * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
-> * Upload the `.rmn` files using [RCU](https://www.davisr.me/projects/rcu/).
 
 </details>
 
@@ -18,7 +17,6 @@
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_sunday_2025.rmdoc)
-* [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/cal_sunday_2025.rmn)
 
 </details>
 
@@ -30,7 +28,6 @@
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_monday_2025.rmdoc)
-* [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/cal_monday_2025.rmn)
 
 </details>
 
@@ -42,7 +39,6 @@
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_sunday_2024.rmdoc)
-* [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/cal_sunday_2024.rmn)
 
 </details>
 
@@ -54,7 +50,6 @@
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_monday_2024.rmdoc)
-* [rmn](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmn/cal_monday_2024.rmn)
 
 </details>
 
