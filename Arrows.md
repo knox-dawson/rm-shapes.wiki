@@ -22,6 +22,10 @@
 
 </details>
 
+This combined file contains the page below and selected pages from the collections above.
+
+* [Arrows combined (rmdoc) -- 51 pages 18M](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/arrows-combined.rmdoc)
+
 ## Arrows
 
 <details>
