@@ -16,9 +16,11 @@
 <details>
 <summary>Download</summary>
 
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-4-Skin-Tones.rmdoc)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-4-Skin-Tones.rmdoc) Squares
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-4-Skin-Tones-Dots.rmdoc) Dots
 
 </details>
 
 [![Colors 4 Skin Tones](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-4-Skin-Tones.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-4-Skin-Tones.png)
+[![Colors 4 Skin Tones Dots](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-4-Skin-Tones-Dots.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-4-Skin-Tones-Dots.png)
 
