@@ -16,9 +16,11 @@
 <details>
 <summary>Download</summary>
 
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-7-Orangish.rmdoc)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-7-Orangish.rmdoc) Squares
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-7-Orangish-Dots.rmdoc) Dots
 
 </details>
 
 [![Colors 7 Orangish](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-7-Orangish.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-7-Orangish.png)
+[![Colors 7 Orangish Dots](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-7-Orangish-Dots.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-7-Orangish-Dots.png)
 
