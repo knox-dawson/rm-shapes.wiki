@@ -20,7 +20,7 @@
 
 </details>
 
-## Alphabet 1
+## Alphabet 1 (larger)
 
 <details>
 <summary>Download</summary>
@@ -58,9 +58,49 @@
 
 [![Alphabet 1d](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-1d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-1d-Lowercase.png)
 
+## Alphabet 1 (smaller)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet 1 smaller upper case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ1.png)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet 1 smaller lower case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az1.png)
+
 > [!NOTE]
 >
-> The extended characters in the following ASCII pages match the font in this alphabet set.
+> The extended characters in the following ASCII pages match the font in the alphabet set below.
 >
 > * [Unicode U0000 ASCII Latin](Unicode-U0000-ASCII-Latin)
 > ---
