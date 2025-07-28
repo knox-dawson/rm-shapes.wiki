@@ -65,7 +65,7 @@
 > * [Unicode U0000 ASCII Latin](Unicode-U0000-ASCII-Latin)
 > ---
 
-## Alphabet 2
+## Alphabet 2 (larger)
 
 <details>
 <summary>Download</summary>
@@ -102,6 +102,46 @@
 </details>
 
 [![Alphabet 2d](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-2d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-2d-Lowercase.png)
+
+## Alphabet 2 (smaller)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet 2 smaller](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ2.png)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet 2 smaller](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az2.png)
 
 ## Alphabet 3
 
