@@ -261,7 +261,7 @@
 
 [![Alphabet 3 smaller lower case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az3.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az3.png)
 
-## Alphabet 4
+## Alphabet 4 (larger)
 
 <details>
 <summary>Download</summary>
