@@ -75,3 +75,25 @@
 
 [![Numbers 5](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Numbers-5.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Numbers-5.png)
 
+## Numbers 6
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Numbers-6.rmdoc)
+
+</details>
+
+[![Numbers 6](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Numbers-6.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Numbers-6.png)
+
+## Numbers 7
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Numbers-7.rmdoc)
+
+</details>
+
+[![Numbers 7](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Numbers-7.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Numbers-7.png)
+
