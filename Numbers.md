@@ -20,6 +20,10 @@
 
 </details>
 
+Below are links that allow you to download each page as a separate notebook.  If instead, you want one notebook with all the pages ...
+
+* [Numbers combined (rmdoc) -- 7 pages 1.8M](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Numbers-combined.rmdoc)
+
 ## Numbers 1
 
 <details>

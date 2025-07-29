@@ -1,5 +1,9 @@
 [Home](home) &#x21D2; [Colors](Colors)
 
+Below are links that allow you to download each page as a separate notebook.  If instead, you want one notebook with all the pages ...
+
+* [Colors combined (rmdoc) -- 12 pages 512K](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-combined.rmdoc)
+
 - [Colors 1](Colors-1)
 - [Colors 2 Greens Blues Violets](Colors-2-Greens-Blues-Violets)
 - [Colors 3 Yellows Oranges Reds Blues](Colors-3-Yellows-Oranges-Reds-Blues)

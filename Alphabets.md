@@ -20,6 +20,10 @@
 
 </details>
 
+Below are links that allow you to download each page as a separate notebook.  If instead, you want one notebook with all the pages ...
+
+* [Alphabets combined (rmdoc) -- 9 pages 3.7M](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabets-combined.rmdoc)
+
 ## Alphabet 1 (larger)
 
 <details>
