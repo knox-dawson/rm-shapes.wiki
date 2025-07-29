@@ -339,3 +339,24 @@
 
 [![Alphabet 4 smaller lower case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az4.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az4.png)
 
+## Alphabet 5
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet 5 upper case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ5.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ5.png)
+
