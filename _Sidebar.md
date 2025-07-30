@@ -53,6 +53,7 @@
   - [Unicode U1FB00 Symbols Legacy Computing](Unicode-U1FB00-Symbols-Legacy-Computing)
 - [Post-it Notes](Post-it-Notes)
 - [Flowchart](Flowchart)
+- [Logic Gates](Logic-Gates)
 - [Calendar](Calendar)
   - [Calendar Yearly](Calendar-Yearly)
   - [Calendar Monthly](Calendar-Monthly)

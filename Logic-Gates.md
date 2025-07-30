@@ -1,0 +1,33 @@
+[Home](home) &#x21D2; [Logic Gates](Logic-Gates)
+
+<details>
+<summary>Usage Tips ...</summary>
+
+<p>
+
+> * To use, upload the `.rmdoc` files to your [reMarkable](https://remarkable.com/) tablet.
+> * Click the links to download the files.
+> * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
+
+</details>
+
+## Logic Gates
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/logic_gates.rmdoc)
+
+</details>
+
+[![Logic Gates](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/logic_gates.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/logic_gates.png)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/logic_gates_svg.rmdoc)
+
+</details>
+
+[![Logic gates (svg)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/logic_gates_svg.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/logic_gates_svg.png)
+

@@ -10,6 +10,7 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 - [Unicode](Unicode)
 - [Post-it Notes](Post-it-Notes)
 - [Flowchart](Flowchart)
+- [Logic Gates](Logic-Gates)
 - [Calendar](Calendar)
 - [Guides](Guides)
 - [Basic Shapes](Basic-Shapes)
