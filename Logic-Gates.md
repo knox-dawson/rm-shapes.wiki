@@ -39,3 +39,16 @@ Hollow line symbols (smaller file size)
 
 [![Logic gates (svg)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/logic_gates_svg.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/logic_gates_svg.png)
 
+### Attribution
+
+By Inductiveload - Own work, Public Domain
+
+* [Buffer](https://commons.wikimedia.org/w/index.php?curid=5729014)
+* [NOT](https://commons.wikimedia.org/w/index.php?curid=5729018)
+* [AND](https://commons.wikimedia.org/w/index.php?curid=5729013)
+* [OR](https://commons.wikimedia.org/w/index.php?curid=5729019)
+* [NAND](https://commons.wikimedia.org/w/index.php?curid=5729015)
+* [NOR](https://commons.wikimedia.org/w/index.php?curid=5729017)
+* [XOR](https://commons.wikimedia.org/w/index.php?curid=5729022)
+* [XNOR](https://commons.wikimedia.org/w/index.php?curid=5729020)
+
