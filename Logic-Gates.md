@@ -31,11 +31,11 @@ Solid line symbols (larger file size)
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/logic_gates_svg.rmdoc)
 
+</details>
+
 ### SVG ("hollow")
 
 Hollow line symbols (smaller file size)
-
-</details>
 
 [![Logic gates (svg)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/logic_gates_svg.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/logic_gates_svg.png)
 
