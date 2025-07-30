@@ -13,6 +13,10 @@
 
 ## Logic Gates
 
+### PNG ("filled")
+
+Solid line symbols (larger file size)
+
 <details>
 <summary>Download</summary>
 
@@ -26,6 +30,10 @@
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/logic_gates_svg.rmdoc)
+
+### SVG ("hollow")
+
+Hollow line symbols (smaller file size)
 
 </details>
 
