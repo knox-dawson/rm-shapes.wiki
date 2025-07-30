@@ -26,16 +26,16 @@ Solid line symbols (larger file size)
 
 [![Logic Gates](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/logic_gates.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/logic_gates.png)
 
+### SVG ("hollow")
+
+Hollow line symbols (smaller file size)
+
 <details>
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/logic_gates_svg.rmdoc)
 
 </details>
-
-### SVG ("hollow")
-
-Hollow line symbols (smaller file size)
 
 [![Logic gates (svg)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/logic_gates_svg.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/logic_gates_svg.png)
 
