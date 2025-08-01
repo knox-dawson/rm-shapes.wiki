@@ -35,6 +35,30 @@
 [![Guides Right](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_guide-right.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_guide-right.png)
 [![Guides Left](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_guide-left.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_guide-left.png)
 
+## Two-up Guides, Center, Full, Right, Left
+
+### After reMarkable version 3.20 (wider toolbar)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_two-up-center.rmdoc) (RM1/2 center)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_two-up-full.rmdoc) (RM1/2 full)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_two-up-right.rmdoc) (RM1/2 right)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_two-up-left.rmdoc) (RM1/2 left)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_two-up-center.rmdoc) (RMPro center)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_two-up-full.rmdoc) (RMPro full)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_two-up-right.rmdoc) (RMPro right)
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_two-up-left.rmdoc) (RMPro left)
+
+</details>
+
+[![Two-up Center](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_two-up-center.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_two-up-center.png)
+[![Two-up Full](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_two-up-full.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_two-up-full.png)
+
+[![Two-up Right](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_two-up-right.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_two-up-right.png)
+[![Two-up Left](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_two-up-left.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_two-up-left.png)
+
 ## Rectangles, Center, Full, Right, Left
 
 ### Before reMarkable version 3.20 (narrower toolbar)
