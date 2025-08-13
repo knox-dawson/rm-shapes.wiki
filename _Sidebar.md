@@ -4,7 +4,7 @@
   - [Alphabets](Alphabets)
   - [Numbers](Numbers)
 - [Notebook Covers](Notebook-Covers)
-- [Notebook Covers Nickel](Notebook-Covers-Nickel)
+  - [Notebook Covers Nickel](Notebook-Covers-Nickel)
 - [Colors](Colors)
   - [Colors 1](Colors-1)
   - [Colors 2 Greens Blues Violets](Colors-2-Greens-Blues-Violets)

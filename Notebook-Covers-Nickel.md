@@ -17,6 +17,8 @@
 > * Click the links to download the files.
 > * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
 
+</details>
+
 ## Notebook Covers Nickel Pink/Blue
 
 ### Filler only
