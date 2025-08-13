@@ -4,6 +4,7 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 
 - [Arrows](Arrows)
 - [Alphabets and Numbers](Alphabets-Numbers)
+- [Notebook Covers](Notebook-Covers)
 - [Colors](Colors)
 - [Games](Games)
 - [Font Awesome](Font-Awesome)

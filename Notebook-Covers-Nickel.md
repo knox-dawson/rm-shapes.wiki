@@ -1,0 +1,56 @@
+[Home](home) &#x21D2; [Notebook Covers](Notebook-Covers) &#x21D2; [Notebook Covers Nickel](Notebook-Covers-Nickel)
+
+> [!NOTE]
+>
+> See also
+>
+> * [Rectangles Nickel](Rectangles-Nickel) for other outline colors
+> * [Alphabets and Numbers](Alphabets-Numbers) for fancy lettering
+> ---
+
+<details>
+<summary>Usage Tips ...</summary>
+
+<p>
+
+> * To use, upload the `.rmdoc` files to your [reMarkable](https://remarkable.com/) tablet.
+> * Click the links to download the files.
+> * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
+
+## Notebook Covers Nickel Pink/Blue
+
+### Filler only
+
+Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut and paste this filler over the outline in a different layer, then swap layers--so the outline is on top--and merge the top layer down.)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Filler-Nickel-PK-BL.rmdoc)
+
+</details>
+
+[![Notebook Cover Filler Nickel Pink/Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Filler-Nickel-PK-BL.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Filler-Nickel-PK-BL.png)
+
+### Black outline
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Nickel-PK-BL.rmdoc)
+
+</details>
+
+[![Notebook Cover Nickel Pink/Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-BL.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-BL.png)
+
+### Blue outline
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Nickel-PK-BL-O-BL.rmdoc)
+
+</details>
+
+[![Notebook Cover Nickel Pink/Blue outline Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-BL-O-BL.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-BL-O-BL.png)
+
