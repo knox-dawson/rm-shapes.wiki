@@ -56,3 +56,40 @@ Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut an
 
 [![Notebook Cover Nickel Pink/Blue outline Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-BL-O-BL.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-BL-O-BL.png)
 
+## Notebook Covers Nickel Pink/Orange
+
+### Filler only
+
+Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut and paste this filler over the outline in a different layer, then swap layers--so the outline is on top--and merge the top layer down.)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Filler-Nickel-PK-OR.rmdoc)
+
+</details>
+
+[![Notebook Cover Filler Nickel Pink/Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Filler-Nickel-PK-OR.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Filler-Nickel-PK-OR.png)
+
+### Black outline
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Nickel-PK-OR.rmdoc)
+
+</details>
+
+[![Notebook Cover Nickel Pink/Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-OR.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-OR.png)
+
+### Blue outline
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Nickel-PK-OR-O-RD.rmdoc)
+
+</details>
+
+[![Notebook Cover Nickel Pink/Blue outline Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-OR-O-RD.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-OR-O-RD.png)
+
