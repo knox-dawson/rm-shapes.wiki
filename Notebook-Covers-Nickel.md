@@ -69,7 +69,7 @@ Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut an
 
 </details>
 
-[![Notebook Cover Filler Nickel Pink/Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Filler-Nickel-PK-OR.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Filler-Nickel-PK-OR.png)
+[![Notebook Cover Filler Nickel Pink/Orange](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Filler-Nickel-PK-OR.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Filler-Nickel-PK-OR.png)
 
 ### Black outline
 
@@ -80,9 +80,9 @@ Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut an
 
 </details>
 
-[![Notebook Cover Nickel Pink/Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-OR.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-OR.png)
+[![Notebook Cover Nickel Pink/Orange](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-OR.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-OR.png)
 
-### Blue outline
+### Red outline
 
 <details>
 <summary>Download</summary>
@@ -91,5 +91,5 @@ Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut an
 
 </details>
 
-[![Notebook Cover Nickel Pink/Blue outline Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-OR-O-RD.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-OR-O-RD.png)
+[![Notebook Cover Nickel Pink/Orange outline Red](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-OR-O-RD.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-OR-O-RD.png)
 
