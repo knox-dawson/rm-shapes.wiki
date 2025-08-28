@@ -93,3 +93,40 @@ Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut an
 
 [![Notebook Cover Nickel Pink/Orange outline Red](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-OR-O-RD.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-OR-O-RD.png)
 
+## Notebook Covers Nickel Pink/Gray
+
+### Filler only
+
+Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut and paste this filler over the outline in a different layer, then swap layers--so the outline is on top--and merge the top layer down.)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Filler-Nickel-PK-GY.rmdoc)
+
+</details>
+
+[![Notebook Cover Filler Nickel Pink/Gray](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Filler-Nickel-PK-GY.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Filler-Nickel-PK-GY.png)
+
+### Black outline
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Nickel-PK-GY.rmdoc)
+
+</details>
+
+[![Notebook Cover Nickel Pink/Gray](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-GY.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-GY.png)
+
+### Magenta outline
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Nickel-PK-GY-O-MG.rmdoc)
+
+</details>
+
+[![Notebook Cover Nickel Pink/Gray outline Magenta](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-PK-GY-O-MG.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-PK-GY-O-MG.png)
+
