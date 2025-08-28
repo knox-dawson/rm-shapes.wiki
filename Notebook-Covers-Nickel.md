@@ -156,7 +156,7 @@ Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut an
 
 [![Notebook Cover Nickel Gray](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-GY.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-GY.png)
 
-### Magenta outline
+### Blue outline
 
 <details>
 <summary>Download</summary>
