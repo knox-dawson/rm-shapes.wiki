@@ -167,3 +167,40 @@ Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut an
 
 [![Notebook Cover Nickel Gray outline Blue](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-GY-O-BL.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-GY-O-BL.png)
 
+## Notebook Covers Nickel Orange
+
+### Filler only
+
+Cut and paste any "Nickel" rectangle outline over this color filler.  (Or cut and paste this filler over the outline in a different layer, then swap layers--so the outline is on top--and merge the top layer down.)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Filler-Nickel-OR.rmdoc)
+
+</details>
+
+[![Notebook Cover Filler Nickel Orange](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Filler-Nickel-OR.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Filler-Nickel-OR.png)
+
+### Black outline
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Nickel-OR.rmdoc)
+
+</details>
+
+[![Notebook Cover Nickel Orange](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-OR.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-OR.png)
+
+### Green outline
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Notebook-Cover-Nickel-OR-O-GN.rmdoc)
+
+</details>
+
+[![Notebook Cover Nickel Orange outline Green](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Notebook-Cover-Nickel-OR-O-GN.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Notebook-Cover-Nickel-OR-O-GN.png)
+
