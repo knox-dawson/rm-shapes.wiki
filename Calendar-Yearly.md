@@ -11,7 +11,57 @@
 
 </details>
 
+## Calendar Yearly Sunday 2026
+
+### English
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_sunday_2026.rmdoc)
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_sunday_2026.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_sunday_2026.png)
+
+### French
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_fr_sunday_2026.rmdoc)
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_fr_sunday_2026.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_fr_sunday_2026.png)
+
+## Calendar Yearly Monday 2026
+
+### English
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_monday_2026.rmdoc)
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_monday_2026.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_monday_2026.png)
+
+### French
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_fr_monday_2026.rmdoc)
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_fr_monday_2026.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_fr_monday_2026.png)
+
 ## Calendar Yearly Sunday 2025
+
+### English
 
 <details>
 <summary>Download</summary>
@@ -22,7 +72,20 @@
 
 [![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_sunday_2025.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_sunday_2025.png)
 
+### French
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_fr_sunday_2025.rmdoc)
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_fr_sunday_2025.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_fr_sunday_2025.png)
+
 ## Calendar Yearly Monday 2025
+
+### English
 
 <details>
 <summary>Download</summary>
@@ -33,7 +96,20 @@
 
 [![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_monday_2025.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_monday_2025.png)
 
+### French
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cal_fr_monday_2025.rmdoc)
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cal_fr_monday_2025.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cal_fr_monday_2025.png)
+
 ## Calendar Yearly Sunday 2024
+
+### English
 
 <details>
 <summary>Download</summary>
