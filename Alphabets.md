@@ -68,6 +68,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-white.rmdoc) | white
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-red.rmdoc) | red
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-blue.rmdoc) | blue
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ1-gray.rmdoc) | gray
@@ -87,6 +88,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-white.rmdoc) | white
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-red.rmdoc) | red
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-blue.rmdoc) | blue
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az1-gray.rmdoc) | gray
@@ -153,6 +155,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-white.rmdoc) | white
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-red.rmdoc) | red
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-blue.rmdoc) | blue
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ2-gray.rmdoc) | gray
@@ -172,6 +175,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-white.rmdoc) | white
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-red.rmdoc) | red
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-blue.rmdoc) | blue
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az2-gray.rmdoc) | gray
@@ -231,6 +235,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ3.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ3-white.rmdoc) | white
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ3-red.rmdoc) | red
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ3-blue.rmdoc) | blue
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ3-gray.rmdoc) | gray
@@ -250,6 +255,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az3.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az3-white.rmdoc) | white
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az3-red.rmdoc) | red
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az3-blue.rmdoc) | blue
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az3-gray.rmdoc) | gray
@@ -309,6 +315,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ4.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ4-white.rmdoc) | white
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ4-red.rmdoc) | red
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ4-blue.rmdoc) | blue
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ4-gray.rmdoc) | gray
@@ -328,6 +335,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az4.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az4-white.rmdoc) | white
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az4-red.rmdoc) | red
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az4-blue.rmdoc) | blue
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az4-gray.rmdoc) | gray
@@ -349,6 +357,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 <summary>Download</summary>
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-white.rmdoc) | white
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-red.rmdoc) | red
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-blue.rmdoc) | blue
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ5-gray.rmdoc) | gray
