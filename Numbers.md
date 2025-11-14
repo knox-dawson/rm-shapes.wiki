@@ -28,12 +28,10 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 ### larger (black only)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Numbers-1.rmdoc)
 
-</details>
 
 [![Numbers Serif](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Numbers-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Numbers-1.png)
 
@@ -63,12 +61,10 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 ### larger (black only)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Numbers-2.rmdoc)
 
-</details>
 
 [![Numbers 2](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Numbers-2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Numbers-2.png)
 
@@ -94,16 +90,13 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 [![Numbers Art Deco](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/n-artdeco.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/n-artdeco.png)
 
-## Numbers Ascii
+## Numbers Sans Serif
 
 ### larger (black only)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Numbers-3.rmdoc)
-
-</details>
 
 [![Numbers 3](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Numbers-3.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Numbers-3.png)
 
@@ -127,18 +120,15 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 </details>
 
-[![Numbers Ascii](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/n-ascii.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/n-ascii.png)
+[![Numbers Sans Serif](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/n-ascii.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/n-ascii.png)
 
 ## Numbers Bold
 
 ### larger (black only)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Numbers-4.rmdoc)
-
-</details>
 
 [![Numbers 4](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Numbers-4.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Numbers-4.png)
 
@@ -168,12 +158,9 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 ### larger (black only)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Numbers-5.rmdoc)
-
-</details>
 
 [![Numbers 5](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Numbers-5.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Numbers-5.png)
 
@@ -203,12 +190,9 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 ### larger (black only)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Numbers-6.rmdoc)
-
-</details>
 
 [![Numbers 6](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Numbers-6.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Numbers-6.png)
 
@@ -238,12 +222,9 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 ### larger (black only)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Numbers-7.rmdoc)
-
-</details>
 
 [![Numbers 7](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Numbers-7.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Numbers-7.png)
 

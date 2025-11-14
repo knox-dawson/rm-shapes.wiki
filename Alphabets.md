@@ -24,45 +24,33 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 * [Alphabets combined (rmdoc) -- 9 pages 3.7M](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabets-combined.rmdoc)
 
-## Alphabet 1 (larger)
+## Alphabet Serif (larger)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-1a-Uppercase.rmdoc)
 
-</details>
+[![Alphabet Serif larger uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-1a-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-1a-Uppercase.png)
 
-[![Alphabet 1a](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-1a-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-1a-Uppercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-1b-Uppercase.rmdoc)
 
-</details>
+[![Alphabet Serif larger uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-1b-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-1b-Uppercase.png)
 
-[![Alphabet 1b](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-1b-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-1b-Uppercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-1c-Lowercase.rmdoc)
 
-</details>
+[![Alphabet Serif larger lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-1c-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-1c-Lowercase.png)
 
-[![Alphabet 1c](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-1c-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-1c-Lowercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-1d-Lowercase.rmdoc)
 
-</details>
+[![Alphabet Serif larger lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-1d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-1d-Lowercase.png)
 
-[![Alphabet 1d](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-1d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-1d-Lowercase.png)
-
-## Alphabet 1 (smaller)
+## Alphabet Serif (smaller)
 
 <details>
 <summary>Download</summary>
@@ -82,7 +70,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 </details>
 
-[![Alphabet 1 smaller upper case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ1.png)
+[![Alphabet Serif smaller uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ1.png)
 
 <details>
 <summary>Download</summary>
@@ -102,7 +90,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 </details>
 
-[![Alphabet 1 smaller lower case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az1.png)
+[![Alphabet Serif smaller lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az1.png)
 
 > [!NOTE]
 >
@@ -111,45 +99,33 @@ Below are links that allow you to download each page as a separate notebook.  If
 > * [Unicode U0000 ASCII Latin](Unicode-U0000-ASCII-Latin)
 > ---
 
-## Alphabet 2 (larger)
+## Alphabet Sans Serif (larger)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-2a-Uppercase.rmdoc)
 
-</details>
+[![Alphabet Sans Serif larger uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-2a-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-2a-Uppercase.png)
 
-[![Alphabet 2a](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-2a-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-2a-Uppercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-2b-Uppercase.rmdoc)
 
-</details>
+[![Alphabet Sans Serif larger uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-2b-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-2b-Uppercase.png)
 
-[![Alphabet 2b](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-2b-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-2b-Uppercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-2c-Lowercase.rmdoc)
 
-</details>
+[![Alphabet Sans Serif larger lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-2c-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-2c-Lowercase.png)
 
-[![Alphabet 2c](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-2c-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-2c-Lowercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-2d-Lowercase.rmdoc)
 
-</details>
+[![Alphabet Sans Serif larger lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-2d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-2d-Lowercase.png)
 
-[![Alphabet 2d](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-2d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-2d-Lowercase.png)
-
-## Alphabet 2 (smaller)
+## Alphabet Sans Serif (smaller)
 
 <details>
 <summary>Download</summary>
@@ -169,7 +145,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 </details>
 
-[![Alphabet 2 smaller](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ2.png)
+[![Alphabet Sans Serif smaller uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ2.png)
 
 <details>
 <summary>Download</summary>
@@ -189,47 +165,35 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 </details>
 
-[![Alphabet 2 smaller](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az2.png)
+[![Alphabet Sans Serif smaller lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az2.png)
 
-## Alphabet 3 (larger)
+## Alphabet Bold (larger)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-3a-Uppercase.rmdoc)
 
-</details>
+[![Alphabet Bold larger uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-3a-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-3a-Uppercase.png)
 
-[![Alphabet 3a](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-3a-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-3a-Uppercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-3b-Uppercase.rmdoc)
 
-</details>
+[![Alphabet Bold larger uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-3b-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-3b-Uppercase.png)
 
-[![Alphabet 3b](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-3b-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-3b-Uppercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-3c-Lowercase.rmdoc)
 
-</details>
+[![Alphabet Bold larger lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-3c-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-3c-Lowercase.png)
 
-[![Alphabet 3c](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-3c-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-3c-Lowercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-3d-Lowercase.rmdoc)
 
-</details>
+[![Alphabet Bold larger lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-3d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-3d-Lowercase.png)
 
-[![Alphabet 3d](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-3d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-3d-Lowercase.png)
-
-## Alphabet 3 (smaller)
+## Alphabet Bold (smaller)
 
 <details>
 <summary>Download</summary>
@@ -249,7 +213,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 </details>
 
-[![Alphabet 3 smaller upper case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ3.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ3.png)
+[![Alphabet Bold smaller uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ3.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ3.png)
 
 <details>
 <summary>Download</summary>
@@ -269,47 +233,35 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 </details>
 
-[![Alphabet 3 smaller lower case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az3.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az3.png)
+[![Alphabet Bold smaller lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az3.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az3.png)
 
-## Alphabet 4 (larger)
+## Alphabet Courier (larger)
 
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-4a-Uppercase.rmdoc)
 
-</details>
+[![Alphabet Courier larger uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-4a-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-4a-Uppercase.png)
 
-[![Alphabet 4a](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-4a-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-4a-Uppercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-4b-Uppercase.rmdoc)
 
-</details>
+[![Alphabet Courier larger uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-4b-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-4b-Uppercase.png)
 
-[![Alphabet 4b](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-4b-Uppercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-4b-Uppercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-4c-Lowercase.rmdoc)
 
-</details>
+[![Alphabet Courier larger lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-4c-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-4c-Lowercase.png)
 
-[![Alphabet 4c](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-4c-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-4c-Lowercase.png)
-
-<details>
-<summary>Download</summary>
+Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Alphabet-4d-Lowercase.rmdoc)
 
-</details>
+[![Alphabet Courier larger lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-4d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-4d-Lowercase.png)
 
-[![Alphabet 4d](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Alphabet-4d-Lowercase.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Alphabet-4d-Lowercase.png)
-
-## Alphabet 4 (smaller)
+## Alphabet Courier (smaller)
 
 <details>
 <summary>Download</summary>
@@ -329,7 +281,7 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 </details>
 
-[![Alphabet 4 smaller upper case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ4.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ4.png)
+[![Alphabet Courier smaller uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ4.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ4.png)
 
 <details>
 <summary>Download</summary>
@@ -349,9 +301,9 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 </details>
 
-[![Alphabet 4 smaller lower case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az4.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az4.png)
+[![Alphabet Courier smaller lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az4.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az4.png)
 
-## Alphabet 5
+## Alphabet Font Awesome
 
 <details>
 <summary>Download</summary>
@@ -371,5 +323,131 @@ Below are links that allow you to download each page as a separate notebook.  If
 
 </details>
 
-[![Alphabet 5 upper case](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ5.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ5.png)
+[![Alphabet Font Awesome uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ5.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ5.png)
+
+## Alphabet Lines 1
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-white.rmdoc) | white
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines1-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet Lines 1 uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ-lines1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ-lines1.png)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-white.rmdoc) | white
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines1-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet Lines 1 lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az-lines1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az-lines1.png)
+
+## Alphabet Lines 2
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-white.rmdoc) | white
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines2-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet Lines 1 uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ-lines2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ-lines2.png)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-white.rmdoc) | white
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines2-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet Lines 1 lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az-lines2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az-lines2.png)
+
+## Alphabet Lines 3
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-white.rmdoc) | white
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/AZ-lines3-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet Lines 1 uppercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/AZ-lines3.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/AZ-lines3.png)
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3.rmdoc) | black
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-white.rmdoc) | white
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-red.rmdoc) | red
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-blue.rmdoc) | blue
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-gray.rmdoc) | gray
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-green.rmdoc) | green
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-yellow.rmdoc) | yellow
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-cyan.rmdoc) | cyan
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-magenta.rmdoc) | magenta
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-pink.rmdoc) | pink
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-lightgreen.rmdoc) | lightgreen
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/az-lines3-lightyellow.rmdoc) | lightyellow
+
+</details>
+
+[![Alphabet Lines 1 lowercase](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/az-lines3.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/az-lines3.png)
 
