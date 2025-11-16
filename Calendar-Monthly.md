@@ -64,6 +64,16 @@
 <details>
 <summary>Download</summary>
 
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_monday_short_2026.rmdoc) [RMPro]
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_monday_short_2026.rmdoc) [RM1/2]
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_jan_monday_short_2026.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_jan_monday_short_2026.png)
+
+<details>
+<summary>Download</summary>
+
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_monday_2026.rmdoc) [RMPro]
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_monday_2026.rmdoc) [RM1/2]
 
@@ -72,6 +82,16 @@
 [![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_jan_monday_2026.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_jan_monday_2026.png)
 
 ### French
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rmpro_fr_monday_short_2026.rmdoc) [RMPro]
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/rm2_fr_monday_short_2026.rmdoc) [RM1/2]
+
+</details>
+
+[![Calendar](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/rm2_fr_jan_monday_short_2026.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/rm2_fr_jan_monday_short_2026.png)
 
 <details>
 <summary>Download</summary>
