@@ -3,6 +3,7 @@ Welcome to the rm-shapes wiki!
 All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 
 - [Arrows](Arrows)
+- [Stars](Stars)
 - [Alphabets and Numbers](Alphabets-Numbers)
 - [Backgrounds](Backgrounds)
 - [Colors](Colors)
