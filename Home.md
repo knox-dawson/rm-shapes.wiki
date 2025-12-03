@@ -4,6 +4,7 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 
 - [Arrows](Arrows)
 - [Stars](Stars)
+- [Bullets](Bullets)
 - [Alphabets and Numbers](Alphabets-Numbers)
 - [Backgrounds](Backgrounds)
 - [Colors](Colors)

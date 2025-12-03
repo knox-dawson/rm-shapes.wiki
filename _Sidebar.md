@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Arrows](Arrows)
 - [Stars](Stars)
+- [Bullets](Bullets)
 - [Alphabets and Numbers](Alphabets-Numbers)
   - [Alphabets](Alphabets)
   - [Numbers](Numbers)
