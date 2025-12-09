@@ -100,7 +100,7 @@
 - [Octagons Horizontal](Octagons-Horizontal)
 - [Octagons Vertical](Octagons-Vertical)
 - [Art](Art)
-- [Experiements](Experiements)
+- [Experiments](Experiments)
 	- [Experiments Drawj2d Fill](Experiments-Drawj2d-Fill)
 	- [Experiments Reddit Question](Experiments-Reddit-Question)
 
