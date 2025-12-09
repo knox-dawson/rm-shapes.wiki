@@ -13,10 +13,22 @@
 
 ## Notebook Covers
 
+Duplicate the cover you want and move it out into your notebook.
+
 ### Download
 
 * [notebook_covers.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/notebook_covers.rmdoc)
 
 [![Notebook Covers](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/notebook_covers.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/notebook_covers.png)
+
+## Notebook Covers Thin
+
+This notebook contains only the outlined covers but with thinner outlines.
+
+### Download
+
+* [notebook_covers_thin.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/notebook_covers_thin.rmdoc)
+
+[![Notebook Covers Thin](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/notebook_covers_thin.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/notebook_covers_thin.png)
 
 
