@@ -11,39 +11,26 @@
 
 </details>
 
-## Post-it Notes 2up
+## Post-it Notes
 
-<details>
-<summary>Download</summary>
+These post-it notes are vector shapes, so you can cut and paste, resize, flip, rotate, etc. with no loss of sharpness.
 
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/post_it_notes_2up.rmdoc)
-* [hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/post_it_notes_2up.hcl)
+### Caveat
 
-</details>
+I've used reMarkable tablets for years.  Early on, I adopted an "I never erase" policy, because both of the eraser functions do inexplicable things to my content.  If I need to erase, I use the "Select" and "Cut" functions (and yes, it means you have to tap "Clear clipboard" but that never bothered me much).
 
-[![Post-it Notes 2up](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post_it_notes_2up.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post_it_notes_2up.png)
+I mention the above because when you write on these post-it notes, everything should work as expected--except erasing.  It might work fine or it might erase the post-it note background (inexplicably).  So I recommend you don't erase.
 
-## Post-it Notes 4up
+Finally, if you use "Select" and "Cut" to erase, you will likely see "ghosts" of what you cut, e.g., a white rectangle in the middle of the post-it.  These rectangles are not really there.  If you exit the document and reopen it, the ghost rectangles disappear.  Another way to remove the ghosts is to zoom in (or out) and then tap the "1x" button to resize the pagekkj. You might expect the "five finger refresh" (if you implemented it) to take care of these ghosts, but it doesn't.  Which is too bad. So ...
 
-<details>
-<summary>Download</summary>
+Summary (TL;DR):
 
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/post_it_notes_4up.rmdoc)
-* [hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/post_it_notes_4up.hcl)
+* Don't erase, use "Select"/"Cut" instead
+* If you get ghosts, zoom in and tap back to 1x (or exit and reopen)
 
-</details>
+### Download
 
-[![Post-it Notes 4up](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post_it_notes_4up.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post_it_notes_4up.png)
+* [post-it_notes.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/post-it_notes.rmdoc)
 
-## Post-it Notes 3up
-
-<details>
-<summary>Download</summary>
-
-* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/post_it_notes_3up.rmdoc)
-* [hcl](https://github.com/knox-dawson/rm-shapes/blob/main/hcl/post_it_notes_3up.hcl)
-
-</details>
-
-[![Post-it Notes 3up](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post_it_notes_3up.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post_it_notes_3up.png)
+[![Post-It Notes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post-it_notes.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post-it_notes.png)
 

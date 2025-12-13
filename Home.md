@@ -3,20 +3,20 @@ Welcome to the rm-shapes wiki!
 All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 
 - [Arrows](Arrows)
-- [Stars](Stars)
-- [Bullets](Bullets)
+- [Stars](Stars) <b>New!</b>
+- [Bullets](Bullets) <b>New!</b>
 - [Alphabets and Numbers](Alphabets-Numbers)
-- [Backgrounds](Backgrounds)
+- [Backgrounds](Backgrounds) <b>New!</b>
 - [Colors](Colors)
 - [Games](Games)
 - [Font Awesome](Font-Awesome)
 - [Unicode](Unicode)
-- [Post-it Notes](Post-it-Notes)
+- [Post-it Notes](Post-it-Notes) <b>New!</b>
 - [Flowchart](Flowchart)
 - [Logic Gates](Logic-Gates)
 - [Calendar](Calendar)
 - [Guides](Guides)
-- [Notebook Covers](Notebook-Covers)
+- [Notebook Covers](Notebook-Covers) <b>New!</b>
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
 - [Ovals](Ovals)
