@@ -11,6 +11,8 @@
 
 </details>
 
+These colorful stars are vector shapes, so they can be cut and pasted, resized, flipped, rotated, etc. without any loss of sharpness.
+
 ## Stars Single Color
 
 ### Download

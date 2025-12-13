@@ -11,6 +11,10 @@
 
 </details>
 
+These backgrounds are available for when you want to start a notebook with a color (or black) background, e.g., drawing a sketch or a diagram.  I use the gray background behind my pages that have white text.
+
+Simply duplicate a page and move it out into your notebook or pdf, and add a template as needed.
+
 ## RMPro Color Backgrounds
 
 ### Download

@@ -21,7 +21,7 @@ I've used reMarkable tablets for years.  Early on, I adopted an "I never erase" 
 
 I mention the above because when you write on these post-it notes, everything should work as expected--except erasing.  It might work fine or it might erase the post-it note background (inexplicably).  So I recommend you don't erase.
 
-Finally, if you use "Select" and "Cut" to erase, you will likely see "ghosts" of what you cut, e.g., a white rectangle in the middle of the post-it.  These rectangles are not really there.  If you exit the document and reopen it, the ghost rectangles disappear.  Another way to remove the ghosts is to zoom in (or out) and then tap the "1x" button to resize the pagekkj. You might expect the "five finger refresh" (if you implemented it) to take care of these ghosts, but it doesn't.  Which is too bad. So ...
+Finally, if you use "Select" and "Cut" to erase, you will likely see "ghosts" of what you cut, e.g., a white rectangle in the middle of the post-it.  These rectangles are not really there.  If you exit the document and reopen it, the ghost rectangles disappear.  Another way to remove the ghosts is to zoom in (or out) and then tap the "1x" button to resize the page. You might expect the "five finger refresh" (if you implement it) to take care of these ghosts, but it doesn't, which is too bad. So ...
 
 Summary (TL;DR):
 

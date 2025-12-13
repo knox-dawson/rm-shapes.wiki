@@ -13,6 +13,8 @@
 
 ## Bullets
 
+These colorful bullets are vector shapes, so they can be cut and pasted, resized, flipped, rotated, etc. without any loss of sharpness.
+
 ### Download
 
 * [bullets.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/bullets.rmdoc)
