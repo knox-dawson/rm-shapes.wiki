@@ -32,3 +32,12 @@ This notebook contains only the outlined covers but with thinner outlines.
 [![Notebook Covers Thin](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/notebook_covers_thin.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/notebook_covers_thin.png)
 
 
+## Notebook Covers Shadows
+
+### Download
+
+* [notebook_covers_shadows.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/notebook_covers_shadows.rmdoc)
+
+[![Notebook Covers Shadows](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/notebook_covers_shadows.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/notebook_covers_shadows.png)
+
+
