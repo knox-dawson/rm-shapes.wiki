@@ -2,22 +2,25 @@ Welcome to the rm-shapes wiki!
 
 All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 
+- [Alphabets and Numbers](Alphabets-Numbers)
+- [Calendar](Calendar)
+
+- [Colors](Colors)
 - [Arrows](Arrows)
 - [Stars](Stars) <b>New!</b>
 - [Bullets](Bullets) <b>New!</b>
 - [Checklists](Checklists) <b>New!</b>
-- [Alphabets and Numbers](Alphabets-Numbers)
-- [Backgrounds](Backgrounds) <b>New!</b>
-- [Colors](Colors)
-- [Games](Games)
-- [Font Awesome](Font-Awesome)
-- [Unicode](Unicode)
 - [Post-it Notes](Post-it-Notes) <b>New!</b>
+- [Notebook Covers](Notebook-Covers) <b>New!</b>
+- [Backgrounds](Backgrounds) <b>New!</b>
+- [Guides](Guides)
+- [Games](Games)
 - [Flowchart](Flowchart)
 - [Logic Gates](Logic-Gates)
-- [Calendar](Calendar)
-- [Guides](Guides)
-- [Notebook Covers](Notebook-Covers) <b>New!</b>
+
+- [Font Awesome](Font-Awesome)
+- [Unicode](Unicode)
+
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
 - [Ovals](Ovals)
@@ -31,5 +34,6 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 - [Septagons](Septagons)
 - [Octagons Horizontal](Octagons-Horizontal)
 - [Octagons Vertical](Octagons-Vertical)
+
 - [Art](Art)
 - [Experiments](Experiments)
