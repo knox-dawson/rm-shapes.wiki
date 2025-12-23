@@ -2,6 +2,7 @@
 - [Arrows](Arrows)
 - [Stars](Stars)
 - [Bullets](Bullets)
+- [Checklists](Checklists)
 - [Alphabets and Numbers](Alphabets-Numbers)
   - [Alphabets](Alphabets)
   - [Numbers](Numbers)
