@@ -13,7 +13,7 @@
 
 ## Checklists
 
-These checklists are aligned to the templates Grid Large, Grid Medium, and Grid Small.
+These checklists are aligned to the templates Grid large, Grid medium, and Grid small.
 
 To extend a list, select the layer and cut and paste what you need.
 
