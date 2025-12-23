@@ -4,7 +4,6 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 
 - [Alphabets and Numbers](Alphabets-Numbers)
 - [Calendar](Calendar)
-
 - [Colors](Colors)
 - [Arrows](Arrows)
 - [Stars](Stars) <b>New!</b>
@@ -17,10 +16,8 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 - [Games](Games)
 - [Flowchart](Flowchart)
 - [Logic Gates](Logic-Gates)
-
 - [Font Awesome](Font-Awesome)
 - [Unicode](Unicode)
-
 - [Basic Shapes](Basic-Shapes)
 - [Circles](Circles)
 - [Ovals](Ovals)
@@ -34,6 +31,5 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 - [Septagons](Septagons)
 - [Octagons Horizontal](Octagons-Horizontal)
 - [Octagons Vertical](Octagons-Vertical)
-
 - [Art](Art)
 - [Experiments](Experiments)
