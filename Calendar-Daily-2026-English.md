@@ -39,7 +39,7 @@ Each month is a separate notebook, so you can navigate to each month using the t
 
 <p>
 You might create a folder for the year and put all the monthly notebooks there.
-If you really do want all the months in one file, the [rmcat](https://github.com/kg4zow/rm2-scripts/tree/main/rmcat/) utility is great for that.
+If you really do want all the months in one file, the rmcat utility (https://github.com/kg4zow/rm2-scripts/tree/main/rmcat/) is great for that.
 </p>
 
 </details>
