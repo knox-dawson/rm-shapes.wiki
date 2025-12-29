@@ -2,3 +2,4 @@
 
 - [Calendar Yearly](Calendar-Yearly)
 - [Calendar Monthly](Calendar-Monthly)
+- [Calendar Daily](Calendar-Daily)
