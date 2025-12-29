@@ -1,13 +1,13 @@
 [Home](home) &#x21D2; [Unicode](Unicode) &#x21D2; [Unicode U1F000 Mahjong Tiles](Unicode-U1F000-Mahjong-Tiles)
 
 <details>
-<summary>Usage Tips ...</summary>
+<summary>How to install ...</summary>
 
 <p>
 
-> * To use, upload the `.rmdoc` files to your [reMarkable](https://remarkable.com/) tablet.
-> * Click the links to download the files.
-> * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files) (See "How to enable USB transfer on your reMarkable").
+> * To install, upload the `.rmdoc` files to your [reMarkable](https://remarkable.com/) tablet.
+> * Click the rmdoc links below to download the files.
+> * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files).
 
 </details>
 

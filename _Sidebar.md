@@ -5,6 +5,7 @@
 - [Calendar](Calendar)
   - [Calendar Yearly](Calendar-Yearly)
   - [Calendar Monthly](Calendar-Monthly)
+  - [Calendar Daily](Calendar-Daily)
 - [Colors](Colors)
   - [Colors 1](Colors-1)
   - [Colors 2 Greens Blues Violets](Colors-2-Greens-Blues-Violets)
