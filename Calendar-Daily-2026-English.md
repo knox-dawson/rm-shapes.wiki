@@ -14,6 +14,36 @@
 
 </details>
 
+<details>
+<summary>TL;DR Motivations and Suggestions</summary>
+
+## Motivations
+
+<p>
+There are lots of hyperlinked PDF planners available.
+This monthly planner isn't one of those.
+These daily pages are all simply notebook pages, and anything on the page can be cut, pasted, resized, etc.
+Any template can be applied--lines, grids, etc.
+The notes you write are not confined to a particular PDF page.
+</p>
+
+## Navigation
+
+<p>
+Basic tablet navigation, like swiping through pages and browsing the page overview, are how you jump from day to day.
+Hacks could be an option for navigation if you install hacks, including bookmarks, table of contents, and possibly even links between pages.
+Each month is a separate notebook, so you can navigate to each month using the tablet file browser.
+</p>
+
+## Suggestions
+
+<p>
+You might create a folder for the year and put all the monthly notebooks there.
+If you really do want all the months in one file, the [rmcat](https://github.com/kg4zow/rm2-scripts/tree/main/rmcat/) utility is great for that.
+</p>
+
+</details>
+
 ## Calendar Daily 2026 English
 
 ### Sunday-start
