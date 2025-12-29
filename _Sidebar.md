@@ -6,6 +6,8 @@
   - [Calendar Yearly](Calendar-Yearly)
   - [Calendar Monthly](Calendar-Monthly)
   - [Calendar Daily](Calendar-Daily)
+    - [Calendar Daily 2026 English](Calendar-Daily-2026-English)
+    - [Calendar Daily 2026 French](Calendar-Daily-2026-French)
 - [Colors](Colors)
   - [Colors 1](Colors-1)
   - [Colors 2 Greens Blues Violets](Colors-2-Greens-Blues-Violets)
