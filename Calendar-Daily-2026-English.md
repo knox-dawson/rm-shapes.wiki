@@ -15,7 +15,7 @@
 </details>
 
 <details>
-<summary>TL;DR Motivations and Suggestions</summary>
+<summary><b>TL;DR Motivations and Suggestions</b></summary>
 
 ## Motivations
 
