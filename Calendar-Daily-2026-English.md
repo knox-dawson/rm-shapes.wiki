@@ -42,6 +42,14 @@ You might create a folder for the year and put all the monthly notebooks there.
 If you really do want all the months in one file, the rmcat utility (https://github.com/kg4zow/rm2-scripts/tree/main/rmcat/) is great for that.
 </p>
 
+<p>
+Each day might be one continuous page.
+Or you might insert more notebook pages after each daily cover page.
+Each daily cover page has the date at the bottom, e.g., `• 2026-01-01 Thu` that you can cut and paste at the top of each page you insert.
+Other date formats are available in the separate "Dates" notebook at the bottom of this page.
+You could select the format you like and move that page into your calendar notebook to cut and paste from.
+</p>
+
 </details>
 
 ## Calendar Daily 2026 English
