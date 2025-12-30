@@ -12,6 +12,8 @@
 > * Click the rmdoc links below to download the files.
 > * Upload the `.rmdoc` files using the [reMarkable Web UI](https://support.remarkable.com/s/article/importing-and-exporting-files).
 
+</p>
+
 </details>
 
 <details>
