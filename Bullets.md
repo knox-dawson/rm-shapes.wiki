@@ -13,7 +13,7 @@
 
 ## Caveat
 
-These shapes look great on the tablet, in the desktop and phone apps, and in utilities like RCU.  They also look great when exported as PNG.  However, when exported as PDF, they do not display as well.  So if you need stars that look okay when exported as PDF, you could look in the Unicode or Font Awesome pages, e.g., [Unicode U1F780 Geometric Shapes Extended](Unicode-U1F780-Geometric-Shapes-Extended).
+These shapes look great on the tablet, in the desktop and phone apps, and in utilities like RCU.  They also look great when exported as PNG.  However, when exported as PDF, they do not display as well.  So if you need bullet shapes that look okay when exported as PDF, you could look in the Unicode or Font Awesome pages, e.g., [Unicode U1F780 Geometric Shapes Extended](Unicode-U1F780-Geometric-Shapes-Extended).
 
 ## Bullets
 
