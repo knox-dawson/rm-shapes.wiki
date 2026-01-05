@@ -11,6 +11,12 @@
 
 </details>
 
+## Caveat
+
+These shapes look great on the tablet, in the desktop and phone apps, and in utilities like RCU.  They also look great when exported as PNG.  However, when exported as PDF, they do not display as well.
+
+Work is under way to fix this.  Stay tuned.
+
 ## Checklists
 
 These checklists are aligned to the templates Grid large, Grid medium, and Grid small.
