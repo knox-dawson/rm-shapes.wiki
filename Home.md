@@ -6,12 +6,13 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 - [Calendar](Calendar) <b>New!</b> Daily calendars for 2026
 - [Colors](Colors)
 - [Arrows](Arrows)
-- [Stars](Stars) <b>New!</b>
-- [Bullets](Bullets) <b>New!</b>
-- [Checklists](Checklists) <b>New!</b>
+- [Stars](Stars)
+- [Bullets](Bullets)
+- [Checklists](Checklists)
+- [Flags](Flags) <b>New!</b>
 - [Post-it Notes](Post-it-Notes) <b>New!</b>
 - [Notebook Covers](Notebook-Covers) <b>New!</b>
-- [Backgrounds](Backgrounds) <b>New!</b>
+- [Backgrounds](Backgrounds)
 - [Guides](Guides)
 - [Games](Games)
 - [Flowchart](Flowchart)

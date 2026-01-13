@@ -22,6 +22,7 @@
 - [Stars](Stars)
 - [Bullets](Bullets)
 - [Checklists](Checklists)
+- [Flags](Flags)
 - [Post-it Notes](Post-it-Notes)
 - [Notebook Covers](Notebook-Covers)
 - [Backgrounds](Backgrounds)
