@@ -32,6 +32,16 @@ These colorful flags are vector shapes, so they can be cut and pasted, resized, 
 [![Flags](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/flags1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/flags1.png)
 [![Flags](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/flags2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/flags2.png)
 
+## Flags added 2026-02-06
+
+- Malaysia (my)
+- Namibia (na)
+- Pakistan (pk)
+- Saint Kitts and Nevis (kn)
+- Taiwan (tw)
+- Venezuela (ve)
+- Western Sahara (eh)
+
 ## Flags added 2026-02-03
 
 - Australia (au)
@@ -43,29 +53,6 @@ These colorful flags are vector shapes, so they can be cut and pasted, resized, 
 - Seychelles (sc)
 - Tanzania (tz)
 - United Kingdom (gb)
-
-## Flags added 2026-01-28
-
-- Antigua and Barbuda (ag)
-- Bahrain (bh)
-- Burundi (bi)
-- Cape Verde (cv)
-- Democratic Republic of the Congo (cd)
-- Greece (gr)
-- Greenland (gl)
-- Guyana (gy)
-- Honduras (hn)
-- Israel (il)
-- Libya (ly)
-- Maldives (mv)
-- Micronesia (fm)
-- Republic of the Congo (cg)
-- Somalia (so)
-- Switzerland (ch)
-- Syria (sy)
-- Togo (tg)
-- Trinidad and Tobago (tt)
-- Vietnam (vn)
 
 ## Flags with geometric shapes
 
@@ -132,6 +119,7 @@ These colorful flags are vector shapes, so they can be cut and pasted, resized, 
 - Lithuania (lt)
 - Luxembourg (lu)
 - Madagascar (mg)
+- Malaysia (my)
 - Maldives (mv)
 - Mali (ml)
 - Martinique (mq)
@@ -139,11 +127,13 @@ These colorful flags are vector shapes, so they can be cut and pasted, resized, 
 - Micronesia (fm)
 - Monaco (mc)
 - Myanmar (mm)
+- Namibia (na)
 - Nauru (nr)
 - Netherlands (nl)
 - Nigeria (ng)
 - North Korea (kp)
 - Norway (no)
+- Pakistan (pk)
 - Palau (pw)
 - Palestine (ps)
 - Panama (pa)
@@ -154,6 +144,7 @@ These colorful flags are vector shapes, so they can be cut and pasted, resized, 
 - Republic of the Congo (cg)
 - Romania (ro)
 - Russia (ru)
+- Saint Kitts and Nevis (kn)
 - Saint Martin (mf)
 - São Tomé and Príncipe (st)
 - Seychelles (sc)
@@ -163,6 +154,7 @@ These colorful flags are vector shapes, so they can be cut and pasted, resized, 
 - Sweden (se)
 - Switzerland (ch)
 - Syria (sy)
+- Taiwan (tw)
 - Tanzania (tz)
 - Togo (tg)
 - Trinidad and Tobago (tt)
@@ -170,18 +162,13 @@ These colorful flags are vector shapes, so they can be cut and pasted, resized, 
 - United Arab Emirates (ae)
 - United Kingdom (gb)
 - United States (us)
+- Venezuela (ve)
 - Vietnam (vn)
+- Western Sahara (eh)
 - Yemen (ye)
 
 ### To do
 
-- Malaysia (my)
-- Namibia (na)
-- Pakistan (pk)
-- Saint Kitts and Nevis (kn)
-- Taiwan (tw)
-- Venezuela (ve)
-- Western Sahara (eh)
 - Azerbaijan (az)
 - Central African Republic (cf)
 - Gambia (gm)
