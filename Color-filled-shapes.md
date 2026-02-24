@@ -2,6 +2,14 @@
 
 ## Color-filled Shapes
 
+### Doodles
+
+I wanted to describe my observations about what you can get the tablet to render as shapes.
+
+I start with some notes and diagrams and after that with a general discussion.
+
+(Click the image to see a larger version.)
+
 [![Color-filled Shapes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/color-filled-shapes-p1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/color-filled-shapes-p1.png)
 
 [![Color-filled Shapes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/color-filled-shapes-p2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/color-filled-shapes-p2.png)
@@ -19,12 +27,6 @@
 [![Color-filled Shapes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/color-filled-shapes-p8.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/color-filled-shapes-p8.png)
 
 [![Color-filled Shapes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/color-filled-shapes-p9.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/color-filled-shapes-p9.png)
-
-### Doodles
-
-I wanted to describe my observations about what you can get the tablet to render as shapes.
-
-I start with some notes and diagrams and after that with a general discussion.
 
 ### Discussion
 
