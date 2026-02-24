@@ -4,9 +4,9 @@
 
 ### Doodles
 
-I wanted to describe my observations about what you can get the tablet to render as shapes.
+I want to describe my observations about what you can get the tablet to render as shapes.
 
-I start with some notes and diagrams and after that with a general discussion.
+I'll start with some notes and diagrams and after that, a general discussion.
 
 (Click the image to see a larger version.)
 
@@ -32,7 +32,7 @@ I start with some notes and diagrams and after that with a general discussion.
 
 * I hope to inspire developers to enable the creation of color-filled shapes.
 
-* I created these shapes by cobbling together low level function calls using the code in Drawj2d.
+* I create these shapes by cobbling together low level function calls using the code in Drawj2d.
 
 * I can imagine the author of Drawj2d adding this capability to the HCL language-based function calls.
 
@@ -51,7 +51,7 @@ I start with some notes and diagrams and after that with a general discussion.
     * color fill a rectangle
     * color fill a triangle
 
-* Color filling other shapes should be possible, e.g., any polygon can be divided into triangles from a common center(ish) point, and this can be color filled as triangles.
+* Color filling other shapes should be possible, e.g., polygons can be divided into triangles from a common center(ish) point, and this can be color filled as triangles.
 
 * I am not a mathematician, so I can't describe the challenges for color filling non-circular shapes with curved perimeters. I can vaguely imagine some method similar to the polygon-via-triangles method mentioned above, but with very narrow triangles (to give the appearance of a curved perimeter).
 

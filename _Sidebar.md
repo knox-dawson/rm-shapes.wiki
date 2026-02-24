@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Color-filled Shapes](Color-filled-shapes)
 - [Alphabets and Numbers](Alphabets-Numbers)
   - [Alphabets](Alphabets)
   - [Numbers](Numbers)
