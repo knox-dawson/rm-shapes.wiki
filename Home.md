@@ -3,7 +3,6 @@ Welcome to the rm-shapes wiki!
 All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 
 - [Color-filled Shapes](Color-filled-shapes) A discussion.
-
 - [Alphabets and Numbers](Alphabets-Numbers)
 - [Calendar](Calendar) <b>New!</b> Daily calendars for 2026
 - [Colors](Colors)
