@@ -2,6 +2,10 @@
 
 ## Color-filled Shapes
 
+### Download
+
+* [Color-Filled-Shapes.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Color-Filled_Shapes.rmdoc)
+
 ### Doodles
 
 I want to describe my observations about what you can get the tablet to render as shapes.
