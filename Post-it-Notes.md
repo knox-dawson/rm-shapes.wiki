@@ -37,3 +37,29 @@ These post-it notes are vector shapes, so you can cut and paste, resize, flip, r
 
 [![Post-It Notes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post-it_notes.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post-it_notes.png)
 
+## More design options
+
+### No drop shadow, no folded down corner
+
+[![Post-It Notes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post-it-s0c0.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post-it-s0c0.png)
+
+### No drop shadow, folded down corner same color
+
+[![Post-It Notes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post-it-s0c1a.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post-it-s0c1a.png)
+
+### No drop shadow, folded down corner contrasting color
+
+[![Post-It Notes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post-it-s0c1b.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post-it-s0c1b.png)
+
+### With drop shadow, no folded down corner
+
+[![Post-It Notes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post-it-s1c0.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post-it-s1c0.png)
+
+### With drop shadow, folded down corner same color
+
+[![Post-It Notes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post-it-s1c1a.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post-it-s1c1a.png)
+
+### With drop shadow, folded down corner contrasting color
+
+[![Post-It Notes](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/post-it-s1c1b.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/post-it-s1c1b.png)
+
