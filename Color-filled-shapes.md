@@ -4,7 +4,7 @@
 
 ### Download
 
-* [Color-Filled-Shapes.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Color-Filled_Shapes.rmdoc)
+* [Color-Filled-Shapes.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Color-Filled-Shapes.rmdoc)
 
 ### Doodles
 
