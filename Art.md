@@ -13,23 +13,17 @@
 
 ## Cat
 
-<details>
-<summary>Download</summary>
+### Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cat-png.rmdoc)
-
-</details>
 
 [![Cat](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cat.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cat.png)
 
 ## Rose 1
 
-<details>
-<summary>Download</summary>
+### Download
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Rose1.rmdoc)
-
-</details>
 
 [![Rose 1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Rose1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Rose1.png)
 
