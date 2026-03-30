@@ -11,6 +11,17 @@
 
 </details>
 
+## Cat
+
+<details>
+<summary>Download</summary>
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/cat-png.rmdoc)
+
+</details>
+
+[![Cat](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/cat.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/cat.png)
+
 ## Rose 1
 
 <details>
