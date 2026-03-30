@@ -19,6 +19,7 @@
   - [Colors 7 Orangish](Colors-7-Orangish)
   - [Colors 8 Mix](Colors-8-Mix)
   - [Colors 9 Skin Tones Rydia](Colors-9-Skin-Tones-Rydia)
+- [Emoji](Emoji)
 - [Arrows](Arrows)
 - [Stars](Stars)
 - [Bullets](Bullets)

@@ -19,7 +19,7 @@ These shapes look great on the tablet, in the desktop and phone apps, and in uti
 
 ### Download
 
-* [Emoji-Smileys.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Emoji-Smileys.rmdoc)
+* [Emoji-Smileys.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Emoji-Smileys.rmdoc) 23.4 MB
 
 [![Emoji Smileys](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/emoji-smileys.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/emoji-smileys.png)
 
