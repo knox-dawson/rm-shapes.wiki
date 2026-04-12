@@ -15,7 +15,7 @@
 
 ### Download
 
-* [Emoji-Smileys.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Emoji-Smileys.rmdoc) 23.4 MB
+* [Emoji-Smileys.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Emoji-Smileys.rmdoc)
 
 [![Emoji Smileys](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/emoji-smileys.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/emoji-smileys.png)
 
