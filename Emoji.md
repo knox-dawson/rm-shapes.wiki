@@ -11,10 +11,6 @@
 
 </details>
 
-## Caveat
-
-These shapes look great on the tablet, in the desktop and phone apps, and in utilities like RCU.  They also look great when exported as PNG.  However, when exported as PDF, they do not display as well.
-
 ## Emoji Smileys
 
 ### Download
