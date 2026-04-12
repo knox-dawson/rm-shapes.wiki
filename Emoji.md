@@ -19,12 +19,12 @@
 
 [![Emoji Smileys](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/emoji-smileys.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/emoji-smileys.png)
 
+## Emoji People
 
-<footer>
-  <p>
-    Emoji images derived from <em>Noto Emoji v2.034 – smileys</em> by
-    <a href="https://www.google.com/" target="_blank" rel="noopener noreferrer">Google</a>.
-    Source: <a href="https://commons.wikimedia.org/wiki/Category:Noto_emoji_v2.034_-_smileys" target="_blank" rel="noopener noreferrer">Wikimedia Commons – Noto emoji v2.034 – smileys</a>.
-    Licensed under the <a href="https://scripts.sil.org/OFL" target="_blank" rel="noopener noreferrer">SIL Open Font License, Version 1.1</a>.
-  </p>
-</footer>
+### Download
+
+* [Emoji-People.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Emoji-People.rmdoc)
+
+[![Emoji People](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/emoji-people.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/emoji-people.png)
+
+
