@@ -11,6 +11,15 @@
 
 </details>
 
+## Emoji
+
+Over 1,900 emoji stickers!
+
+Source:
+
+* https://www.unicode.org/emoji/charts/full-emoji-list.html
+* https://fonts.google.com/noto/specimen/Noto+Color+Emoji
+
 ## Emoji Smileys
 
 ### Download
