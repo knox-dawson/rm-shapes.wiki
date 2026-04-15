@@ -6,13 +6,13 @@ All shapes were generated using [Drawj2d](https://drawj2d.sourceforge.io/).
 - [Alphabets and Numbers](Alphabets-Numbers)
 - [Calendar](Calendar)
 - [Colors](Colors)
-- [Emoji](Emoji)
+- [Emoji](Emoji) <b>New!</b>
 - [Arrows](Arrows)
 - [Stars](Stars)
 - [Bullets](Bullets)
 - [Checklists](Checklists)
 - [Flags](Flags)
-- [Post-it Notes](Post-it-Notes) <b>New!</b>
+- [Post-it Notes](Post-it-Notes)
 - [Notebook Covers](Notebook-Covers)
 - [Backgrounds](Backgrounds)
 - [Guides](Guides)
