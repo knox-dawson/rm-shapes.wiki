@@ -18,9 +18,11 @@
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-6-Purplish.rmdoc) Squares
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-6-Purplish-Dots.rmdoc) Dots
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/colors-6-rgb.rmdoc) RGB Comparisons
 
 </details>
 
 [![Colors 6 Purplish](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-6-Purplish.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-6-Purplish.png)
 [![Colors 6 Purplish Dots](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-6-Purplish-Dots.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-6-Purplish-Dots.png)
+[![Colors 6 RGB Comparisons](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/colors-6-rgb.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/colors-6-rgb.png)
 

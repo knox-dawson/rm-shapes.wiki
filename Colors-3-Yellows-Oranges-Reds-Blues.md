@@ -18,9 +18,11 @@
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-3-Yellows-Oranges-Reds-Blues.rmdoc) Squares
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-3-Yellows-Oranges-Reds-Blues-Dots.rmdoc) Dots
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/colors-3-rgb.rmdoc) RGB Comparisons
 
 </details>
 
 [![Colors 3 Yellows Oranges Reds Blues](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-3-Yellows-Oranges-Reds-Blues.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-3-Yellows-Oranges-Reds-Blues.png)
 [![Colors 3 Yellows Oranges Reds Blues Dots](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-3-Yellows-Oranges-Reds-Blues-Dots.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-3-Yellows-Oranges-Reds-Blues-Dots.png)
+[![Colors 3 RGB Comparisons](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/colors-3-rgb.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/colors-3-rgb.png)
 

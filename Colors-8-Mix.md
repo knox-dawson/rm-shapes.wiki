@@ -18,9 +18,11 @@
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-8-Mix.rmdoc) Squares
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-8-Mix-Dots.rmdoc) Dots
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/colors-8-rgb.rmdoc) RGB Comparisons
 
 </details>
 
 [![Colors 8 Mix](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-8-Mix.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-8-Mix.png)
 [![Colors 8 Mix Dots](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-8-Mix-Dots.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-8-Mix-Dots.png)
+[![Colors 8 RGB Comparisons](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/colors-8-rgb.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/colors-8-rgb.png)
 

@@ -18,9 +18,11 @@
 
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-2-Greens-Blues-Violets.rmdoc) Squares
 * [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Colors-2-Greens-Blues-Violets-Dots.rmdoc) Dots
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/colors-2-rgb.rmdoc) RGB Comparisons
 
 </details>
 
 [![Colors 2 Greens Blues Violets](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-2-Greens-Blues-Violets.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-2-Greens-Blues-Violets.png)
 [![Colors 2 Greens Blues Violets Dots](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/Colors-2-Greens-Blues-Violets-Dots.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/Colors-2-Greens-Blues-Violets-Dots.png)
+[![Colors 2 RGB Comparisons](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/colors-2-rgb.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/colors-2-rgb.png)
 
