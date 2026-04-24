@@ -20,6 +20,8 @@
   - [Colors 8 Mix](Colors-8-Mix)
   - [Colors 9 Skin Tones Rydia](Colors-9-Skin-Tones-Rydia)
 - [Emoji](Emoji)
+  - [Emoji Noto Color](Emoji-Noto-Color)
+  - [Emoji Noto Color Shortcodes](Emoji-Noto-Color-Shortcodes)
 - [Arrows](Arrows)
 - [Stars](Stars)
 - [Bullets](Bullets)
