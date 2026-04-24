@@ -1,4 +1,4 @@
-[Home](home) &#x21D2; [Emoji Noto Color](Emoji-Noto-Color)
+[Home](home) &#x21D2; [Emoji](Emoji) &#x21D2; [Emoji Noto Color](Emoji-Noto-Color)
 
 <details>
 <summary>How to install ...</summary>
