@@ -13,6 +13,8 @@
 
 ## Openmoji Color
 
+Over 4,200 emoji stickers!
+
 ## Openmoji Smileys
 
 ### Download
@@ -168,7 +170,7 @@
 * [Openmoji-Extras-Color-3.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Openmoji-Extras-Color-3.rmdoc)
 * [Openmoji-Extras-Color-4.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Openmoji-Extras-Color-4.rmdoc)
 * [Openmoji-Extras-Color-5.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Openmoji-Extras-Color-5.rmdoc)
-* [Openmoji-Extras-Color-5.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Openmoji-Extras-Color-5.rmdoc)
+* [Openmoji-Extras-Color-6.rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/Openmoji-Extras-Color-6.rmdoc)
 
 [![Openmoji Extras Color 1](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/openmoji-extras-color-1.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/openmoji-extras-color-1.png)
 [![Openmoji Extras Color 2](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/openmoji-extras-color-2.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/openmoji-extras-color-2.png)
