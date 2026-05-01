@@ -11,6 +11,14 @@
 
 </details>
 
+## Lincoln in Dalivision
+
+### Download
+
+* [rmdoc](https://github.com/knox-dawson/rm-shapes/raw/refs/heads/main/rmdoc/abe.rmdoc)
+
+[![Lincoln in Dalivision](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/thumb/abe.png)](https://raw.githubusercontent.com/knox-dawson/rm-shapes/refs/heads/main/png/abe.png)
+
 ## Cat
 
 ### Download
